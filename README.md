@@ -8,9 +8,10 @@ Why: `magicrule.pages.dev` returns HTTP 404 to my devices' update path
 through rawstatic instead. List contents are unchanged from upstream.
 
 - Source: https://magicrule.pages.dev/data/_shared/artifacts/
-- Sync: GitHub Actions runs `sync.sh` daily (14:30 Asia/Shanghai) and on
-  manual dispatch. A failed fetch or validation fails the workflow and
-  leaves the last good copy in place.
+- Sync: a Muse scheduled job runs `sync-from-muse.sh` daily at about
+  14:57 Asia/Shanghai. (GitHub Actions cannot be used: the upstream returns
+  HTTP 404 to datacenter runners, verified 2026-12-03.) A failed fetch or
+  validation leaves the last good copy in place and is reported.
 - Use: `https://rawstatic.com/tuanmiefadongji/magicrule-mirror/main/rules/<file>.list`
   (fallback: `https://raw.githubusercontent.com/tuanmiefadongji/magicrule-mirror/main/rules/<file>.list`)
 
