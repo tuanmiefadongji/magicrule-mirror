@@ -1,5 +1,5 @@
 # NAME: AI-Merged
-# AI 合并名单：Anthropic + GlobalAI + shangrenxi AI.list + woyaocairidi ai.list 合并去重（708 条，不含 PROCESS-NAME）。2026-12-03 由 Muse 维护，Surge RULE-SET 引用时请带 no-resolve。
+# AI 合并名单：Anthropic + GlobalAI + shangrenxi AI.list + woyaocairidi ai.list 合并去重（709 条，不含 PROCESS-NAME）。2026-12-03 由 Muse 维护，Surge RULE-SET 引用时请带 no-resolve。 2026-12-05 补 searchgpt.com（GlobalAI 上游同日新增）。
 DOMAIN,oauthaccountmanager.googleapis.com
 DOMAIN,accounts.spacex.ai
 DOMAIN,ai.youdao.com
@@ -547,6 +547,7 @@ DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,s2csntp.miz.nao.ac.jp
 DOMAIN-SUFFIX,search.windows.net
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,secretmanager.googleapis.com
 DOMAIN-SUFFIX,segment.com
 DOMAIN-SUFFIX,segment.io
