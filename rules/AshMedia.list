@@ -1,0 +1,22 @@
+# NAME: AshMedia
+# Ash 官方配置融合规则（目标 Media），2026-12-05 从 SR v2.1 本地规则外置，内容与原本地规则逐条一致
+DOMAIN-SUFFIX,abcnews.com
+DOMAIN-SUFFIX,disneylandparis.com
+DOMAIN-SUFFIX,disneyprivacycenter.com
+DOMAIN-SUFFIX,disneytermsofuse.com
+DOMAIN-SUFFIX,dlp-media.com
+DOMAIN-SUFFIX,hotstar-cdn.net
+DOMAIN-SUFFIX,hotstar-labs.com
+DOMAIN-SUFFIX,hotstar.com
+DOMAIN-SUFFIX,hotstarext.com
+DOMAIN-SUFFIX,hsprepack.akamaized.net
+DOMAIN-SUFFIX,starott.com
+DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,thewaltdisneycompany.com
+DOMAIN,wmff.warnermediacdn.com
+DOMAIN-SUFFIX,h264.io
+DOMAIN-SUFFIX,hbomaxdash.s.llnwi.net
+DOMAIN-SUFFIX,max.com
+DOMAIN-SUFFIX,discomax.com
+DOMAIN-SUFFIX,bahamut.akamaized.net
+DOMAIN-SUFFIX,hinet.net

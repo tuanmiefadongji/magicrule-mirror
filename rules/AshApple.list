@@ -1,0 +1,13 @@
+# NAME: AshApple
+# Ash 官方配置融合规则（目标 Apple），2026-12-05 从 SR v2.1 本地规则外置，内容与原本地规则逐条一致
+DOMAIN-SUFFIX,apple-ready.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,cp4.cloudflare.com
+DOMAIN-SUFFIX,apple-livephotoskit.com
+DOMAIN-SUFFIX,applemusic.com
+DOMAIN-SUFFIX,apzones.com
+DOMAIN-KEYWORD,apple.com.akadns.net
+DOMAIN-KEYWORD,apple.com.edgekey.net
+DOMAIN-KEYWORD,apple-support.akadns.net
+DOMAIN-KEYWORD,icloud.com.akadns.net
+DOMAIN-KEYWORD,testflight

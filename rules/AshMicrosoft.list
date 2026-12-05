@@ -1,0 +1,11 @@
+# NAME: AshMicrosoft
+# Ash 官方配置融合规则（目标 Microsoft），2026-12-05 从 SR v2.1 本地规则外置，内容与原本地规则逐条一致
+DOMAIN-SUFFIX,linkedin.com
+DOMAIN-SUFFIX,linkedin.cn
+DOMAIN-SUFFIX,azure
+DOMAIN-SUFFIX,bing
+DOMAIN-SUFFIX,hotmail
+DOMAIN-SUFFIX,microsoft
+DOMAIN-SUFFIX,office
+DOMAIN-SUFFIX,skype
+DOMAIN-SUFFIX,unity3dcloud.cn
