@@ -1,9 +1,9 @@
 # NAME: GlobalAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-03 11:58:02
-# DOMAIN: 77
-# DOMAIN-SUFFIX: 353
+# UPDATED: 2026-12-05 02:07:49
+# DOMAIN: 76
+# DOMAIN-SUFFIX: 355
 # DOMAIN-KEYWORD: 11
 # URL-REGEX: 1
 # IP-CIDR: 1
@@ -55,7 +55,6 @@ DOMAIN,ernie.baidu.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,geminiweb-pa.clients.google.com
-DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,idetoolkits-hostedfiles.amazonaws.com
@@ -341,6 +340,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -380,6 +380,7 @@ DOMAIN-SUFFIX,replit.dev
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,runway.com
 DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
