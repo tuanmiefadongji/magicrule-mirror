@@ -1,4 +1,4 @@
 # NAME: AshAI
-# Ash 官方配置融合规则（目标 ✨AI），2026-12-05 从 SR v2.1 本地规则外置，内容与原本地规则逐条一致
+# Ash 官方配置融合规则（目标 ✨AI），2026-12-05 从 SR v2.1 本地规则外置，按原文件顺序分段，逐条一致
 DOMAIN,autopush-cloudcode-pa.sandbox.googleapis.com
 DOMAIN-KEYWORD,aiplatform.googleapis.com

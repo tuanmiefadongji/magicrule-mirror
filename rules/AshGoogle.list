@@ -1,5 +1,5 @@
 # NAME: AshGoogle
-# Ash 官方配置融合规则（目标 Google），2026-12-05 从 SR v2.1 本地规则外置，内容与原本地规则逐条一致
+# Ash 官方配置融合规则（目标 Google），2026-12-05 从 SR v2.1 本地规则外置，按原文件顺序分段，逐条一致
 DOMAIN-SUFFIX,download.qatp1.net
 DOMAIN-SUFFIX,monitoring.qpdp1.net
 DOMAIN-SUFFIX,qagpublic.qatp1.net
