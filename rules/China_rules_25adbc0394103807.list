@@ -1,12 +1,12 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-05 03:42:04
+# UPDATED: 2026-12-06 04:20:42
 # DOMAIN: 20
 # DOMAIN-SUFFIX: 6478
 # DOMAIN-KEYWORD: 10
 # USER-AGENT: 30
-# IP-CIDR: 3845
+# IP-CIDR: 3843
 # IP-CIDR6: 4
 
 DOMAIN,api.blipsandchitz.me
@@ -8585,7 +8585,6 @@ IP-CIDR,160.25.194.0/23,no-resolve
 IP-CIDR,160.250.102.0/23,no-resolve
 IP-CIDR,160.250.14.0/23,no-resolve
 IP-CIDR,160.250.84.0/23,no-resolve
-IP-CIDR,160.30.230.0/23,no-resolve
 IP-CIDR,160.83.110.0/24,no-resolve
 IP-CIDR,161.163.0.0/21,no-resolve
 IP-CIDR,161.163.28.0/23,no-resolve
@@ -8609,7 +8608,6 @@ IP-CIDR,163.61.178.0/23,no-resolve
 IP-CIDR,163.61.202.0/23,no-resolve
 IP-CIDR,163.61.214.0/23,no-resolve
 IP-CIDR,165.101.70.0/24,no-resolve
-IP-CIDR,165.99.4.0/24,no-resolve
 IP-CIDR,166.111.0.0/16,no-resolve
 IP-CIDR,167.139.0.0/16,no-resolve
 IP-CIDR,167.220.244.0/22,no-resolve
