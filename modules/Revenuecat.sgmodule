@@ -1,0 +1,11 @@
+#!name=Revenuecat-系列解锁合集
+#!desc=RevenueCat 订阅解锁合集（本地转换版，绕开 ScriptHub 在线转换；源脚本 chxm1023/Rewrite Reheji.js，2026-12-06 版）
+#!author=ddm1023 (chxm1023)
+#!homepage=https://github.com/chxm1023/Rewrite
+
+[Script]
+Revenuecat-Response = type=http-response, pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), requires-body=1, max-size=0, timeout=10, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Reheji.js
+Revenuecat-Request = type=http-request, pattern=^https:\/\/api\.(revenuecat|rc-backup)\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), requires-body=1, max-size=0, timeout=10, script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/Reheji.js
+
+[MITM]
+hostname = %APPEND% api.revenuecat.com, api.rc-backup.com
