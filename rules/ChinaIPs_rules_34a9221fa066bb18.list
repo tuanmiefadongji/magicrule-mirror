@@ -1,8 +1,8 @@
 # NAME: ChinaIPs
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-07 20:48:39
-# IP-CIDR: 11917
+# UPDATED: 2026-12-08 17:12:21
+# IP-CIDR: 11918
 # IP-CIDR6: 4057
 # IP-ASN: 5076
 
@@ -9474,6 +9474,7 @@ IP-CIDR,218.240.128.0/19,no-resolve
 IP-CIDR,218.240.160.0/21,no-resolve
 IP-CIDR,218.240.168.0/24,no-resolve
 IP-CIDR,218.240.176.0/20,no-resolve
+IP-CIDR,218.241.112.0/22,no-resolve
 IP-CIDR,218.241.113.0/24,no-resolve
 IP-CIDR,218.241.114.0/23,no-resolve
 IP-CIDR,218.241.116.0/23,no-resolve
