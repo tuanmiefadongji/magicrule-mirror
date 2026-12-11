@@ -1,12 +1,12 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-08 07:47:25
+# UPDATED: 2026-12-10 05:35:13
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6478
+# DOMAIN-SUFFIX: 6476
 # DOMAIN-KEYWORD: 10
 # USER-AGENT: 30
-# IP-CIDR: 3845
+# IP-CIDR: 3842
 # IP-CIDR6: 4
 
 DOMAIN,api.blipsandchitz.me
@@ -4561,8 +4561,6 @@ DOMAIN-SUFFIX,qwdjapp.com
 DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qy.net
 DOMAIN-SUFFIX,qyer.com
 DOMAIN-SUFFIX,qyerstatic.com
@@ -8004,7 +8002,6 @@ IP-CIDR,119.48.0.0/13,no-resolve
 IP-CIDR,119.57.0.0/21,no-resolve
 IP-CIDR,119.57.100.0/23,no-resolve
 IP-CIDR,119.57.102.0/24,no-resolve
-IP-CIDR,119.57.112.0/20,no-resolve
 IP-CIDR,119.57.12.0/24,no-resolve
 IP-CIDR,119.57.132.0/22,no-resolve
 IP-CIDR,119.57.136.0/21,no-resolve
@@ -8575,7 +8572,6 @@ IP-CIDR,160.187.128.0/23,no-resolve
 IP-CIDR,160.19.208.0/23,no-resolve
 IP-CIDR,160.19.210.0/24,no-resolve
 IP-CIDR,160.19.76.0/23,no-resolve
-IP-CIDR,160.191.0.0/24,no-resolve
 IP-CIDR,160.191.195.0/24,no-resolve
 IP-CIDR,160.20.18.0/23,no-resolve
 IP-CIDR,160.202.152.0/22,no-resolve
@@ -9325,7 +9321,7 @@ IP-CIDR,211.154.128.0/17,no-resolve
 IP-CIDR,211.154.64.0/19,no-resolve
 IP-CIDR,211.155.128.0/19,no-resolve
 IP-CIDR,211.155.16.0/20,no-resolve
-IP-CIDR,211.155.160.0/20,no-resolve
+IP-CIDR,211.155.168.0/21,no-resolve
 IP-CIDR,211.155.176.0/22,no-resolve
 IP-CIDR,211.155.184.0/21,no-resolve
 IP-CIDR,211.155.224.0/21,no-resolve
@@ -9463,8 +9459,6 @@ IP-CIDR,218.240.128.0/19,no-resolve
 IP-CIDR,218.240.160.0/21,no-resolve
 IP-CIDR,218.240.168.0/24,no-resolve
 IP-CIDR,218.240.176.0/20,no-resolve
-IP-CIDR,218.241.113.0/24,no-resolve
-IP-CIDR,218.241.114.0/23,no-resolve
 IP-CIDR,218.241.116.0/23,no-resolve
 IP-CIDR,218.241.118.0/24,no-resolve
 IP-CIDR,218.241.121.0/24,no-resolve
@@ -9591,6 +9585,7 @@ IP-CIDR,220.154.147.0/24,no-resolve
 IP-CIDR,220.154.16.0/22,no-resolve
 IP-CIDR,220.154.64.0/20,no-resolve
 IP-CIDR,220.154.80.0/22,no-resolve
+IP-CIDR,220.154.84.0/23,no-resolve
 IP-CIDR,220.160.0.0/12,no-resolve
 IP-CIDR,220.176.0.0/14,no-resolve
 IP-CIDR,220.180.0.0/16,no-resolve
