@@ -1,8 +1,8 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-06 12:52:16
-# DOMAIN: 1890
+# UPDATED: 2026-12-11 02:09:05
+# DOMAIN: 1891
 # DOMAIN-SUFFIX: 20225
 # DOMAIN-KEYWORD: 41
 # USER-AGENT: 2
@@ -1784,6 +1784,7 @@ DOMAIN,tiles2.planet.com
 DOMAIN,tiles3.planet.com
 DOMAIN,tileserver.b10s.net
 DOMAIN,time.akamai.com
+DOMAIN,time.smg.gov.mo
 DOMAIN,time.windows.com
 DOMAIN,tn.txxx.tube
 DOMAIN,tomshardware-data.community.forum

@@ -1,8 +1,8 @@
 # NAME: ChinaIPs
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-10 03:42:43
-# IP-CIDR: 11917
+# UPDATED: 2026-12-11 07:52:13
+# IP-CIDR: 11923
 # IP-CIDR6: 4057
 # IP-ASN: 5076
 
@@ -1380,9 +1380,12 @@ IP-CIDR,103.200.160.0/19,no-resolve
 IP-CIDR,103.200.192.0/22,no-resolve
 IP-CIDR,103.200.220.0/22,no-resolve
 IP-CIDR,103.200.224.0/19,no-resolve
+IP-CIDR,103.200.224.0/23,no-resolve
 IP-CIDR,103.200.224.0/24,no-resolve
 IP-CIDR,103.200.228.0/24,no-resolve
+IP-CIDR,103.200.232.0/23,no-resolve
 IP-CIDR,103.200.232.0/24,no-resolve
+IP-CIDR,103.200.234.0/24,no-resolve
 IP-CIDR,103.200.52.0/22,no-resolve
 IP-CIDR,103.200.64.0/21,no-resolve
 IP-CIDR,103.201.0.0/20,no-resolve
@@ -1928,6 +1931,7 @@ IP-CIDR,103.241.96.0/22,no-resolve
 IP-CIDR,103.242.12.0/22,no-resolve
 IP-CIDR,103.242.128.0/21,no-resolve
 IP-CIDR,103.242.128.0/23,no-resolve
+IP-CIDR,103.242.128.0/24,no-resolve
 IP-CIDR,103.242.131.0/24,no-resolve
 IP-CIDR,103.242.160.0/22,no-resolve
 IP-CIDR,103.242.168.0/21,no-resolve
@@ -7621,6 +7625,7 @@ IP-CIDR,202.57.192.0/20,no-resolve
 IP-CIDR,202.57.192.0/22,no-resolve
 IP-CIDR,202.57.192.0/23,no-resolve
 IP-CIDR,202.57.196.0/22,no-resolve
+IP-CIDR,202.57.200.0/22,no-resolve
 IP-CIDR,202.57.200.0/23,no-resolve
 IP-CIDR,202.57.202.0/23,no-resolve
 IP-CIDR,202.57.202.0/24,no-resolve
@@ -7893,6 +7898,7 @@ IP-CIDR,203.107.52.0/22,no-resolve
 IP-CIDR,203.107.56.0/21,no-resolve
 IP-CIDR,203.107.6.0/24,no-resolve
 IP-CIDR,203.107.64.0/18,no-resolve
+IP-CIDR,203.107.70.0/23,no-resolve
 IP-CIDR,203.107.70.0/24,no-resolve
 IP-CIDR,203.107.72.0/21,no-resolve
 IP-CIDR,203.107.80.0/21,no-resolve
