@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.2.0";
+var VERSION = "0.2.1";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -227,7 +227,7 @@ function itemType(embyItem) {
 
 function itemUrl(embyItem) {
   var kind = embyItem.Type === "Series" ? "show" : (embyItem.Type === "Episode" ? "episode" : "movie");
-  return "https://tv.apple.com/us/" + kind + "/funmedia/" + embyIdToUts(embyItem.Id);
+  return "https://tv.apple.com/us/" + kind + "/funmedia-" + String(embyItem.Id).replace(/[^A-Za-z0-9]/g, "") + "/" + embyIdToUts(embyItem.Id);
 }
 
 /* Poster image. Fixed-size Emby URL (TV app {w}x{h} template substitution
@@ -428,12 +428,7 @@ function handleDetail(embyId) {
             channels: { "tvs.sbd.4000": { id: "tvs.sbd.4000", title: "FunMedia" } }
           }
         };
-        function addMarkers() {
-          var sh = body.data.canvas.shelves;
-          if (body.data.howToWatch && body.data.howToWatch.length) sh.push({ id: "uts.marker.HowToWatch" });
-          if (body.data.content && body.data.content.description) sh.push({ id: "uts.marker.About" });
-          sh.push({ id: "uts.marker.Info" });
-        }
+        function addMarkers() { /* v0.2.1 experiment: fixture shelves [] */ }
         if (item.Type === "Series") {
           return embyGet("/Shows/" + encodeURIComponent(item.Id) + "/Episodes?UserId=" + uid +
             "&Limit=100&Fields=" + ITEM_FIELDS)
@@ -443,9 +438,7 @@ function handleDetail(embyId) {
                 lock.title = "S" + (ep.ParentIndexNumber || 1) + " E" + (ep.IndexNumber || "?") + " " + (ep.Name || "");
                 return lock;
               });
-              if (episodes.length) {
-                body.data.canvas.shelves.push(shelf("edt.col.funmedia-episodes", "剧集", episodes));
-              }
+              /* episodes shelf omitted in v0.2.1 experiment */
               addMarkers();
               return body;
             })
