@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.3.7";
+var VERSION = "0.3.8";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -573,29 +573,59 @@ function handleEpisodes(embyShowId) {
     var uid = encodeURIComponent(auth.userId);
     return embyGet("/Shows/" + encodeURIComponent(embyShowId) + "/Episodes?UserId=" + uid +
       "&Limit=200&Fields=" + ITEM_FIELDS).then(function (json) {
-      var episodes = (json.Items || []).map(function (ep) {
+      var items = json.Items || [];
+      var seasons = {};
+      var episodes = items.map(function (ep, idx) {
+        var sn = ep.ParentIndexNumber || 1;
+        seasons[sn] = (seasons[sn] || 0) + 1;
         return {
           id: embyIdToUts(ep.Id),
           type: "Episode",
           title: ep.Name || "",
           description: ep.Overview || "",
           episodeNumber: ep.IndexNumber || 0,
-          episodeIndex: (ep.IndexNumber || 1) - 1,
-          seasonNumber: ep.ParentIndexNumber || 1,
+          fractionalEpisodeNumber: ep.IndexNumber || 0,
+          episodeIndex: idx,
+          isFirstEpisode: idx === 0,
+          seasonNumber: sn,
+          seasonId: embyIdToUts(embyShowId) + "s" + sn,
           showId: embyIdToUts(embyShowId),
+          showTitle: ep.SeriesName || "",
           url: itemUrl(ep),
           channelId: CHANNEL_ID,
-          duration: ep.RunTimeTicks ? Math.round(ep.RunTimeTicks / 10000000) : undefined,
-          releaseDate: ep.PremiereDate ? String(ep.PremiereDate).slice(0, 10) : undefined,
+          duration: ep.RunTimeTicks ? Math.round(ep.RunTimeTicks / 10000000) : 0,
+          releaseDate: releaseMs(ep),
+          isAppleOriginal: false,
+          seoNoIndex: false,
+          playbackModes: ["Monoscopic"],
+          genres: (ep.Genres || []).map(function (g) {
+            var slug = String(g).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+            return { id: "umc.gnr.tv." + slug, name: g, type: "Genre",
+                     url: "https://tv.apple.com/us/genre/" + slug + "/umc.gnr.tv." + slug };
+          }),
           images: {
             contentImage: backdropImage(ep, auth.token),
             posterArt: backdropImage(ep, auth.token),
+            showPosterArt: posterImage(ep, auth.token),
             shelfItemImage: posterImage(ep, auth.token)
           }
         };
       });
+      var seasonSummaries = Object.keys(seasons).map(function (sn) {
+        return { episodeCount: seasons[sn], id: embyIdToUts(embyShowId) + "s" + sn,
+                 seasonNumber: Number(sn), title: "Season " + sn };
+      });
       log("episodes:", episodes.length);
-      return { data: { episodes: episodes, channels: channelsDict() } };
+      return { data: {
+        episodes: episodes,
+        seasonSummaries: seasonSummaries,
+        totalEpisodeCount: episodes.length,
+        selectedEpisodeIndex: 0,
+        episodesPlayables: {},
+        episodesContentPersonalizedInfo: {},
+        playables: [],
+        channels: channelsDict()
+      } };
     });
   });
 }
