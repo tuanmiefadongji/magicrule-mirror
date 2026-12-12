@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.2.7";
+var VERSION = "0.2.8";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -543,6 +543,14 @@ function handleDetail(embyId) {
           try {
             var ms = res.json && res.json.MediaSources && res.json.MediaSources[0];
             if (ms && ms.TranscodingUrl) hls = ARGS.EmbyServer + ms.TranscodingUrl;
+            else if (ms) {
+              hls = ARGS.EmbyServer + "/Videos/" + encodeURIComponent(item.Id) + "/master.m3u8" +
+                "?MediaSourceId=" + encodeURIComponent(ms.Id || item.Id) +
+                "&PlaySessionId=" + encodeURIComponent(res.json.PlaySessionId || "") +
+                "&api_key=" + encodeURIComponent(auth.token) +
+                "&VideoCodec=h264,hevc&AudioCodec=aac,ac3,eac3&SegmentContainer=ts" +
+                "&MinSegments=1&BreakOnNonKeyFrames=true&TranscodeReasons=ContainerNotSupported";
+            }
             notify("playbackinfo", "status " + res.status + " transcoding " + !!hls +
               " container " + (ms && ms.Container) + " supportsTrans " + (ms && ms.SupportsTranscoding) +
               " direct " + !!(ms && ms.DirectStreamUrl));
