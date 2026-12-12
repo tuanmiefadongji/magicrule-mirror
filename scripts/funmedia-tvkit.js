@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.3.4";
+var VERSION = "0.3.5";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -173,7 +173,7 @@ function embyGet(path) {
 
 /* ---------------- UTS building blocks ---------------- */
 
-var ICON_URL = "https://developer.apple.com/assets/elements/icons/apple-tv/apple-tv-128x128.png";
+var ICON_URL = "https://cdn.jsdelivr.net/gh/tuanmiefadongji/magicrule-mirror@main/images/funmedia-icon.svg";
 
 function brandObject() {
   return {
@@ -498,7 +498,11 @@ function handleDetail(embyId) {
             .then(function (json) {
               var episodes = (json.Items || []).map(function (ep) {
                 var lock = lockupItem(ep, auth.token);
-                lock.title = "S" + (ep.ParentIndexNumber || 1) + " E" + (ep.IndexNumber || "?") + " " + (ep.Name || "");
+                lock.title = "第" + (ep.IndexNumber || "?") + "集 " + (ep.Name || "");
+                lock.caption = "第" + (ep.IndexNumber || "?") + "集";
+                lock.subtitle = "S" + (ep.ParentIndexNumber || 1) + " E" + (ep.IndexNumber || "?");
+                lock.episodeNumber = ep.IndexNumber || 0;
+                lock.seasonNumber = ep.ParentIndexNumber || 1;
                 return lock;
               });
               if (episodes.length) {
