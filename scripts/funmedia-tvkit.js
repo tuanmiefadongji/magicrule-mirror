@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.3.6";
+var VERSION = "0.3.7";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -200,9 +200,7 @@ function brandObject() {
     shouldTrackPlayActivity: false,
     images: {
       appIcon: { url: ICON_URL, width: 1024, height: 1024, isP3: false, supportsLayeredImage: false },
-      shelfItemImage: { url: ICON_URL, width: 1000, height: 1500, isP3: false, supportsLayeredImage: false },
-      logoGlyph: { url: ICON_URL, width: 1024, height: 1024, isP3: false, supportsLayeredImage: false },
-      whiteLogo: { url: ICON_URL, width: 1024, height: 1024, isP3: false, supportsLayeredImage: false }
+      shelfItemImage: { url: ICON_URL, width: 1000, height: 1500, isP3: false, supportsLayeredImage: false }
     }
   };
 }
