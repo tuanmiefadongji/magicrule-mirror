@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.1.9";
+var VERSION = "0.2.0";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -366,16 +366,10 @@ function hlsUrl(auth, embyItem) {
 function playableFor(auth, embyItem) {
   var playableId = "funmedia-playable-" + embyItem.Id;
   var playables = {};
-  playables[playableId] = {
-    id: playableId,
-    title: embyItem.Name || "",
-    channelId: CHANNEL_ID,
-    assets: { hlsUrl: hlsUrl(auth, embyItem) }
-  };
-  if (embyItem.RunTimeTicks) playables[playableId].duration = Math.round(embyItem.RunTimeTicks / 10000000);
+  playables[playableId] = { assets: { hlsUrl: hlsUrl(auth, embyItem) } };
   return {
     playables: playables,
-    howToWatch: [{ channelId: CHANNEL_ID, actions: [{ type: "Play", playableId: playableId }] }],
+    howToWatch: [{ channelId: "tvs.sbd.4000", actions: [{ type: "Play", playableId: playableId }] }],
     smartPlayables: [{ playableId: playableId }]
   };
 }
@@ -386,19 +380,9 @@ function contentObject(embyItem, token) {
     type: itemType(embyItem),
     title: embyItem.Name || "",
     description: embyItem.Overview || "",
-    url: itemUrl(embyItem),
-    channelId: CHANNEL_ID,
-    images: {
-      shelfItemImage: posterImage(embyItem, token),
-      previewImage: backdropImage(embyItem, token)
-    }
+    url: itemUrl(embyItem)
   };
   if (embyItem.RunTimeTicks) content.duration = Math.round(embyItem.RunTimeTicks / 10000000);
-  if (embyItem.PremiereDate) content.releaseDate = String(embyItem.PremiereDate).slice(0, 10);
-  else if (embyItem.ProductionYear) content.releaseDate = embyItem.ProductionYear + "-01-01";
-  if (embyItem.Genres && embyItem.Genres.length) {
-    content.genres = embyItem.Genres.map(function (g) { return { id: String(g).toLowerCase().replace(/[^a-z0-9]+/g, "-"), name: g }; });
-  }
   return content;
 }
 
@@ -441,7 +425,7 @@ function handleDetail(embyId) {
               shelves: []
             },
             content: contentObject(item, auth.token),
-            channels: channelsDict()
+            channels: { "tvs.sbd.4000": { id: "tvs.sbd.4000", title: "FunMedia" } }
           }
         };
         function addMarkers() {
