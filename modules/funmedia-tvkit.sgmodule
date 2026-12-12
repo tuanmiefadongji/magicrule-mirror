@@ -3,16 +3,16 @@
 #!author = Leonard (modeled on NSRingo/TVKit, Apache-2.0)
 #!homepage = https://github.com/NSRingo/TVKit
 #!category = FunMedia
-#!version = 0.2.3
+#!version = 0.2.4
 #!arguments = EmbyServer:"https://emby.auto.funmedia.stream",EmbyUsername:"",EmbyPassword:"",EmbyPolicy:"Emby-HK"
 #!arguments-desc = EmbyServer: Emby 服务器地址\nEmbyUsername: Emby 用户名（自己填，不要外传）\nEmbyPassword: Emby 密码（自己填，不要外传；无密码账号留空；密码里不要带 & 符号）\nEmbyPolicy: 脚本连 Emby 走的策略组名（默认 Emby-HK；留空走规则）
 
 [Script]
-FunMediaTVKit.request = type=http-request, pattern=^https?:\/\/uts-api\.itunes\.apple\.com\/uts\/v3\/(canvases\/Channels\/tvs\.sbd\.funmedia|(movies|shows|episodes)\/umc\.cmc\.funmedia), timeout=30, script-path=https://raw.githubusercontent.com/tuanmiefadongji/magicrule-mirror/main/scripts/funmedia-tvkit.js?v=0.2.3, argument=EmbyServer="{{{EmbyServer}}}"&EmbyUsername="{{{EmbyUsername}}}"&EmbyPassword="{{{EmbyPassword}}}"&EmbyPolicy="{{{EmbyPolicy}}}"
-FunMediaTVKit.response = type=http-response, pattern=^https?:\/\/uts-api\.itunes\.apple\.com\/uts\/(v1|v2|v3)\/, requires-body=1, max-size=1048576, timeout=30, script-path=https://raw.githubusercontent.com/tuanmiefadongji/magicrule-mirror/main/scripts/funmedia-tvkit.js?v=0.2.3, argument=EmbyServer="{{{EmbyServer}}}"&EmbyUsername="{{{EmbyUsername}}}"&EmbyPassword="{{{EmbyPassword}}}"&EmbyPolicy="{{{EmbyPolicy}}}"
+FunMediaTVKit.request = type=http-request, pattern=^https?:\/\/uts-api\.itunes\.apple\.com\/uts\/v3\/(canvases\/Channels\/tvs\.sbd\.funmedia|(movies|shows|episodes)\/umc\.cmc\.funmedia), timeout=30, script-path=https://raw.githubusercontent.com/tuanmiefadongji/magicrule-mirror/main/scripts/funmedia-tvkit.js?v=0.2.4, argument=EmbyServer="{{{EmbyServer}}}"&EmbyUsername="{{{EmbyUsername}}}"&EmbyPassword="{{{EmbyPassword}}}"&EmbyPolicy="{{{EmbyPolicy}}}"
+FunMediaTVKit.response = type=http-response, pattern=^https?:\/\/uts-api\.itunes\.apple\.com\/uts\/(v1|v2|v3)\/, requires-body=1, max-size=1048576, timeout=30, script-path=https://raw.githubusercontent.com/tuanmiefadongji/magicrule-mirror/main/scripts/funmedia-tvkit.js?v=0.2.4, argument=EmbyServer="{{{EmbyServer}}}"&EmbyUsername="{{{EmbyUsername}}}"&EmbyPassword="{{{EmbyPassword}}}"&EmbyPolicy="{{{EmbyPolicy}}}"
 
 [Rule]
-DOMAIN-SUFFIX,funmedia.stream,Emby-HK
+DOMAIN-SUFFIX,funmedia.stream,Emby-HK,pre-matching
 
 [MITM]
 hostname = %APPEND% uts-api.itunes.apple.com
