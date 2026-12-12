@@ -22,14 +22,11 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.3.3";
+var VERSION = "0.3.4";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
 
-function notify(title, body) {
-  try { $persistentStore.write(title + " " + String(body || ""), "funmedia-tvkit-debug"); } catch (e) {}
-}
 function log() {
   var parts = [TAG];
   for (var i = 0; i < arguments.length; i++) parts.push(String(arguments[i]));
@@ -445,10 +442,6 @@ function contentObject(embyItem, token) {
 
 function handleChannelCanvas() {
   return ensureAuth().then(fetchChannelShelves).then(function (shelves) {
-    try {
-      var dbg = $persistentStore.read("funmedia-tvkit-debug");
-      shelves.unshift(shelf("edt.col.funmedia-debug", "DEBUG v" + VERSION + ": " + (dbg || "no-detail-yet"), [brandObject()]));
-    } catch (e) {}
     log("channel canvas shelves:", shelves.length);
     if (!shelves.length) return errorCanvas("媒体库为空或无权访问");
     return {
@@ -471,7 +464,7 @@ function handleDetail(embyId) {
     var uid = encodeURIComponent(auth.userId);
     return embyGet("/Users/" + uid + "/Items/" + encodeURIComponent(embyId) + "?Fields=" + ITEM_FIELDS)
       .then(function (item) {
-        log("detail:", item.Type, item.Name); notify("detail ok", item.Type + " " + item.Name);
+        log("detail:", item.Type, item.Name);
         var canvasId = "uts.cvs.pp." + embyIdToUts(item.Id);
         var ch = brandObject();
         ch.id = "tvs.sbd.4000"; ch.name = "FunMedia"; ch.title = "FunMedia";
@@ -508,7 +501,10 @@ function handleDetail(embyId) {
                 lock.title = "S" + (ep.ParentIndexNumber || 1) + " E" + (ep.IndexNumber || "?") + " " + (ep.Name || "");
                 return lock;
               });
-              /* episodes shelf omitted in v0.2.1 experiment */
+              if (episodes.length) {
+                body.data.canvas.shelves.push(
+                  shelf("edt.col.funmedia-episodes-" + item.Id, "剧集", episodes));
+              }
               addMarkers();
               return body;
             })
@@ -551,10 +547,7 @@ function handleDetail(embyId) {
                 "&VideoCodec=h264,hevc&AudioCodec=aac,ac3,eac3&SegmentContainer=ts" +
                 "&MinSegments=1&BreakOnNonKeyFrames=true&TranscodeReasons=ContainerNotSupported";
             }
-            notify("playbackinfo", "status " + res.status + " transcoding " + !!hls +
-              " container " + (ms && ms.Container) + " supportsTrans " + (ms && ms.SupportsTranscoding) +
-              " direct " + !!(ms && ms.DirectStreamUrl));
-          } catch (e) { notify("playbackinfo error", e.message); }
+          } catch (e) { }
           var play = playableFor(auth, item, hls);
           body.data.playables = play.playables;
           body.data.howToWatch = play.howToWatch;
@@ -562,7 +555,6 @@ function handleDetail(embyId) {
           addMarkers();
           return body;
         }).catch(function (e) {
-          notify("playbackinfo failed", e.message);
           var play = playableFor(auth, item);
           body.data.playables = play.playables;
           body.data.howToWatch = play.howToWatch;
@@ -746,7 +738,6 @@ function doneJSON(body, overrideStatus) {
 
   function failSafe(err) {
     log("error on", path, "-", err && err.message);
-    notify("error " + path, err && err.message);
     if (isOurs) {
       doneJSON(errorCanvas("连接 Emby 失败: " + (err && err.message ? err.message : err)), true);
     } else {
@@ -755,19 +746,6 @@ function doneJSON(body, overrideStatus) {
   }
 
   try {
-    if (/\.m3u8$/.test(path) && typeof $response !== "undefined" && $response && $response.body) {
-      var token = "";
-      try { token = (JSON.parse($persistentStore.read(STORE_KEY) || "{}") || {}).token || ""; } catch (e) {}
-      if (!token) { donePassthrough(); return; }
-      var rewritten = $response.body.split("\n").map(function (line) {
-        var t = line.trim();
-        if (!t || t.charAt(0) === "#") return line;
-        if (/api_key=/.test(t)) return line;
-        return t + (t.indexOf("?") >= 0 ? "&" : "?") + "api_key=" + encodeURIComponent(token);
-      }).join("\n");
-      $done({ body: rewritten });
-      return;
-    }
     if (url.host !== "uts-api.itunes.apple.com") { donePassthrough(); return; }
 
     var isRequestMode = typeof $response === "undefined" || !$response;
