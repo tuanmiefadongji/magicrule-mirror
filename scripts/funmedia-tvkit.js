@@ -22,6 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
+var VERSION = "0.1.3";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -630,7 +631,7 @@ function doneJSON(body, overrideStatus) {
   function failSafe(err) {
     log("error on", path, "-", err && err.message);
     if (isOurs) {
-      doneJSON(errorCanvas("连接 Emby 失败，请检查模块参数与网络"), true);
+      doneJSON(errorCanvas("连接 Emby 失败: " + (err && err.message ? err.message : err)), true);
     } else {
       donePassthrough();
     }
@@ -639,8 +640,15 @@ function doneJSON(body, overrideStatus) {
   try {
     if (url.host !== "uts-api.itunes.apple.com") { donePassthrough(); return; }
 
+    var isRequestMode = typeof $response === "undefined" || !$response;
+    if (!isRequestMode && isOurs) {
+      // Channel/detail paths are mocked by the http-request script;
+      // if we still see the response, leave it untouched.
+      donePassthrough(); return;
+    }
+
     if (path === "/uts/v3/canvases/Channels/" + CHANNEL_ID) {
-      log("channel canvas requested");
+      log("channel canvas requested v" + VERSION);
       handleChannelCanvas().then(function (body) { doneJSON(body, true); }, failSafe);
       return;
     }
