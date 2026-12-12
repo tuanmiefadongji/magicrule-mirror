@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.3.2";
+var VERSION = "0.3.3";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -755,6 +755,19 @@ function doneJSON(body, overrideStatus) {
   }
 
   try {
+    if (/\.m3u8$/.test(path) && typeof $response !== "undefined" && $response && $response.body) {
+      var token = "";
+      try { token = (JSON.parse($persistentStore.read(STORE_KEY) || "{}") || {}).token || ""; } catch (e) {}
+      if (!token) { donePassthrough(); return; }
+      var rewritten = $response.body.split("\n").map(function (line) {
+        var t = line.trim();
+        if (!t || t.charAt(0) === "#") return line;
+        if (/api_key=/.test(t)) return line;
+        return t + (t.indexOf("?") >= 0 ? "&" : "?") + "api_key=" + encodeURIComponent(token);
+      }).join("\n");
+      $done({ body: rewritten });
+      return;
+    }
     if (url.host !== "uts-api.itunes.apple.com") { donePassthrough(); return; }
 
     var isRequestMode = typeof $response === "undefined" || !$response;
