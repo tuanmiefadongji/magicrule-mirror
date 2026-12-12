@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.1.5";
+var VERSION = "0.1.6";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -394,7 +394,7 @@ function contentObject(embyItem, token) {
   if (embyItem.PremiereDate) content.releaseDate = String(embyItem.PremiereDate).slice(0, 10);
   else if (embyItem.ProductionYear) content.releaseDate = embyItem.ProductionYear + "-01-01";
   if (embyItem.Genres && embyItem.Genres.length) {
-    content.genres = embyItem.Genres.map(function (g) { return { name: g }; });
+    content.genres = embyItem.Genres.map(function (g) { return { id: String(g).toLowerCase().replace(/[^a-z0-9]+/g, "-"), name: g }; });
   }
   return content;
 }
@@ -429,7 +429,7 @@ function handleDetail(embyId) {
         var body = {
           data: {
             canvas: {
-              id: "edt.cvs.funmedia" + item.Id,
+              id: "edt.cvs." + embyIdToUts(item.Id).slice("umc.cmc.".length),
               url: itemUrl(item),
               shelves: []
             },
@@ -437,6 +437,12 @@ function handleDetail(embyId) {
             channels: channelsDict()
           }
         };
+        function addMarkers() {
+          var sh = body.data.canvas.shelves;
+          if (body.data.howToWatch && body.data.howToWatch.length) sh.push({ id: "uts.marker.HowToWatch" });
+          if (body.data.content && body.data.content.description) sh.push({ id: "uts.marker.About" });
+          sh.push({ id: "uts.marker.Info" });
+        }
         if (item.Type === "Series") {
           return embyGet("/Shows/" + encodeURIComponent(item.Id) + "/Episodes?UserId=" + uid +
             "&Limit=100&Fields=" + ITEM_FIELDS)
@@ -449,11 +455,12 @@ function handleDetail(embyId) {
               if (episodes.length) {
                 body.data.canvas.shelves.push(shelf("edt.col.funmedia-episodes", "剧集", episodes));
               }
-              body.data.howToWatch = [{ channelId: CHANNEL_ID, actions: [] }];
+              addMarkers();
               return body;
             })
             .catch(function (e) {
               log("episodes failed:", e.message);
+              addMarkers();
               return body;
             });
         }
@@ -461,6 +468,7 @@ function handleDetail(embyId) {
         body.data.playables = play.playables;
         body.data.howToWatch = play.howToWatch;
         body.data.smartPlayables = play.smartPlayables;
+        addMarkers();
         return body;
       });
   });
