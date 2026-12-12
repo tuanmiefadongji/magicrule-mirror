@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.1.4";
+var VERSION = "0.1.5";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -208,7 +208,13 @@ function brandObject() {
 }
 
 function embyIdToUts(id) { return ITEM_PREFIX + String(id).replace(/[^A-Za-z0-9]/g, ""); }
-function utsIdToEmby(id) { return String(id).slice(ITEM_PREFIX.length); }
+function utsIdToEmby(id) {
+  var raw = String(id).slice(ITEM_PREFIX.length);
+  if (/^[0-9a-fA-F]{32}$/.test(raw)) {
+    return raw.slice(0,8)+"-"+raw.slice(8,12)+"-"+raw.slice(12,16)+"-"+raw.slice(16,20)+"-"+raw.slice(20);
+  }
+  return raw;
+}
 
 function itemType(embyItem) {
   if (embyItem.Type === "Series") return "Show";
