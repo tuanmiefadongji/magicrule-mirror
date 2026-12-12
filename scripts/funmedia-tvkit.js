@@ -118,6 +118,7 @@ function login() {
   }
   log("logging in to Emby as", ARGS.EmbyUsername);
   return httpJSON({
+    method: "POST",
     url: ARGS.EmbyServer + "/Users/AuthenticateByName",
     headers: {
       "Content-Type": "application/json",
