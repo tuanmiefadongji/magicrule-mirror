@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.2.6";
+var VERSION = "0.2.7";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -520,13 +520,13 @@ function handleDetail(embyId) {
         }
         return httpJSON({
           url: ARGS.EmbyServer + "/Items/" + encodeURIComponent(item.Id) +
-               "/PlaybackInfo?UserId=" + uid,
+               "/PlaybackInfo?UserId=" + uid + "&EnableDirectPlay=false&EnableDirectStream=false&EnableTranscoding=true&MaxStreamingBitrate=8000000",
           method: "POST",
           headers: { "X-Emby-Token": auth.token, "Content-Type": "application/json",
                      "Accept": "application/json" },
           body: JSON.stringify({
             DeviceProfile: {
-              MaxStreamingBitrate: 40000000,
+              MaxStreamingBitrate: 8000000,
               DirectPlayProfiles: [{ Container: "mp4,m4v,mov", Type: "Video",
                                      VideoCodec: "h264,hevc", AudioCodec: "aac,ac3,eac3" }],
               TranscodingProfiles: [{ Container: "ts", Type: "Video", Protocol: "hls",
@@ -543,7 +543,9 @@ function handleDetail(embyId) {
           try {
             var ms = res.json && res.json.MediaSources && res.json.MediaSources[0];
             if (ms && ms.TranscodingUrl) hls = ARGS.EmbyServer + ms.TranscodingUrl;
-            notify("playbackinfo", "status " + res.status + " transcoding " + !!hls);
+            notify("playbackinfo", "status " + res.status + " transcoding " + !!hls +
+              " container " + (ms && ms.Container) + " supportsTrans " + (ms && ms.SupportsTranscoding) +
+              " direct " + !!(ms && ms.DirectStreamUrl));
           } catch (e) { notify("playbackinfo error", e.message); }
           var play = playableFor(auth, item, hls);
           body.data.playables = play.playables;
