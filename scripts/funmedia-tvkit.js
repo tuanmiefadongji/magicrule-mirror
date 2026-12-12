@@ -113,8 +113,8 @@ function clearAuth() {
 }
 
 function login() {
-  if (!ARGS.EmbyUsername || !ARGS.EmbyPassword) {
-    return Promise.reject(new Error("EmbyUsername/EmbyPassword not set in module arguments"));
+  if (!ARGS.EmbyUsername) {
+    return Promise.reject(new Error("EmbyUsername not set in module arguments"));
   }
   log("logging in to Emby as", ARGS.EmbyUsername);
   return httpJSON({
