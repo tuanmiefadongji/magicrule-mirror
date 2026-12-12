@@ -22,11 +22,14 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.1.6";
+var VERSION = "0.1.7";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
 
+function notify(title, body) {
+  try { $notification.post("FunMediaTVKit", title, String(body || "")); } catch (e) {}
+}
 function log() {
   var parts = [TAG];
   for (var i = 0; i < arguments.length; i++) parts.push(String(arguments[i]));
@@ -425,7 +428,7 @@ function handleDetail(embyId) {
     var uid = encodeURIComponent(auth.userId);
     return embyGet("/Users/" + uid + "/Items/" + encodeURIComponent(embyId) + "?Fields=" + ITEM_FIELDS)
       .then(function (item) {
-        log("detail:", item.Type, item.Name);
+        log("detail:", item.Type, item.Name); notify("detail ok", item.Type + " " + item.Name);
         var body = {
           data: {
             canvas: {
@@ -646,6 +649,7 @@ function doneJSON(body, overrideStatus) {
 
   function failSafe(err) {
     log("error on", path, "-", err && err.message);
+    notify("error " + path, err && err.message);
     if (isOurs) {
       doneJSON(errorCanvas("连接 Emby 失败: " + (err && err.message ? err.message : err)), true);
     } else {
