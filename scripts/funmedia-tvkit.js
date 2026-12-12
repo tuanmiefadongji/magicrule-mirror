@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.2.5";
+var VERSION = "0.2.6";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -535,7 +535,7 @@ function handleDetail(embyId) {
                                       BreakOnNonKeyFrames: true }],
               SubtitleProfiles: [{ Format: "vtt", Method: "Hls" }]
             },
-            EnableDirectPlay: true, EnableDirectStream: true, EnableTranscoding: true
+            EnableDirectPlay: false, EnableDirectStream: false, EnableTranscoding: true
           }),
           timeout: 15
         }).then(function (res) {
