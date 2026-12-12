@@ -22,13 +22,13 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.1.7";
+var VERSION = "0.1.8";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
 
 function notify(title, body) {
-  try { $notification.post("FunMediaTVKit", title, String(body || "")); } catch (e) {}
+  try { $persistentStore.write(title + " " + String(body || ""), "funmedia-tvkit-debug"); } catch (e) {}
 }
 function log() {
   var parts = [TAG];
@@ -406,6 +406,10 @@ function contentObject(embyItem, token) {
 
 function handleChannelCanvas() {
   return ensureAuth().then(fetchChannelShelves).then(function (shelves) {
+    try {
+      var dbg = $persistentStore.read("funmedia-tvkit-debug");
+      if (dbg) shelves.unshift(shelf("edt.col.funmedia-debug", "DEBUG: " + dbg, [brandObject()]));
+    } catch (e) {}
     log("channel canvas shelves:", shelves.length);
     if (!shelves.length) return errorCanvas("媒体库为空或无权访问");
     return {
