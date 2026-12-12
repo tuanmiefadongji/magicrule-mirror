@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.2.4";
+var VERSION = "0.2.5";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -363,7 +363,7 @@ function hlsUrl(auth, embyItem) {
   return ARGS.EmbyServer + "/Videos/" + embyItem.Id + "/master.m3u8?" + params.join("&");
 }
 
-function playableFor(auth, embyItem) {
+function playableFor(auth, embyItem, hlsOverride) {
   var playableId = "tvs.sbd.4000:funmedia" + String(embyItem.Id).replace(/[^A-Za-z0-9]/g, "") + ":1";
   var playables = {};
   var rel = releaseMs(embyItem);
@@ -385,7 +385,7 @@ function playableFor(auth, embyItem) {
     serviceName: "FunMedia",
     playbackModes: ["Monoscopic"],
     releaseDate: rel,
-    assets: { hlsUrl: hlsUrl(auth, embyItem) }
+    assets: { hlsUrl: hlsOverride || hlsUrl(auth, embyItem) }
   };
   return {
     playables: playables,
@@ -518,12 +518,48 @@ function handleDetail(embyId) {
               return body;
             });
         }
-        var play = playableFor(auth, item);
-        body.data.playables = play.playables;
-        body.data.howToWatch = play.howToWatch;
-        body.data.smartPlayables = play.smartPlayables;
-        addMarkers();
-        return body;
+        return httpJSON({
+          url: ARGS.EmbyServer + "/Items/" + encodeURIComponent(item.Id) +
+               "/PlaybackInfo?UserId=" + uid,
+          method: "POST",
+          headers: { "X-Emby-Token": auth.token, "Content-Type": "application/json",
+                     "Accept": "application/json" },
+          body: JSON.stringify({
+            DeviceProfile: {
+              MaxStreamingBitrate: 40000000,
+              DirectPlayProfiles: [{ Container: "mp4,m4v,mov", Type: "Video",
+                                     VideoCodec: "h264,hevc", AudioCodec: "aac,ac3,eac3" }],
+              TranscodingProfiles: [{ Container: "ts", Type: "Video", Protocol: "hls",
+                                      VideoCodec: "h264,hevc", AudioCodec: "aac,ac3,eac3",
+                                      MaxAudioChannels: "6", MinSegments: 1,
+                                      BreakOnNonKeyFrames: true }],
+              SubtitleProfiles: [{ Format: "vtt", Method: "Hls" }]
+            },
+            EnableDirectPlay: true, EnableDirectStream: true, EnableTranscoding: true
+          }),
+          timeout: 15
+        }).then(function (res) {
+          var hls = null;
+          try {
+            var ms = res.json && res.json.MediaSources && res.json.MediaSources[0];
+            if (ms && ms.TranscodingUrl) hls = ARGS.EmbyServer + ms.TranscodingUrl;
+            notify("playbackinfo", "status " + res.status + " transcoding " + !!hls);
+          } catch (e) { notify("playbackinfo error", e.message); }
+          var play = playableFor(auth, item, hls);
+          body.data.playables = play.playables;
+          body.data.howToWatch = play.howToWatch;
+          body.data.smartPlayables = play.smartPlayables;
+          addMarkers();
+          return body;
+        }).catch(function (e) {
+          notify("playbackinfo failed", e.message);
+          var play = playableFor(auth, item);
+          body.data.playables = play.playables;
+          body.data.howToWatch = play.howToWatch;
+          body.data.smartPlayables = play.smartPlayables;
+          addMarkers();
+          return body;
+        });
       });
   });
 }
