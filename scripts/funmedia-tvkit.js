@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.2.1";
+var VERSION = "0.2.2";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -364,14 +364,49 @@ function hlsUrl(auth, embyItem) {
 }
 
 function playableFor(auth, embyItem) {
-  var playableId = "funmedia-playable-" + embyItem.Id;
+  var playableId = "tvs.sbd.4000:funmedia" + String(embyItem.Id).replace(/[^A-Za-z0-9]/g, "") + ":1";
   var playables = {};
-  playables[playableId] = { assets: { hlsUrl: hlsUrl(auth, embyItem) } };
+  var rel = releaseMs(embyItem);
+  playables[playableId] = {
+    id: playableId,
+    channelId: "tvs.sbd.4000",
+    contentId: embyIdToUts(embyItem.Id),
+    contentType: itemType(embyItem),
+    duration: embyItem.RunTimeTicks ? Math.round(embyItem.RunTimeTicks / 10000000) : 0,
+    entitlementReason: "Subscription",
+    isEntitledToPlay: true,
+    isEntitledToPlayOnDevice: true,
+    isDownloadable: false,
+    isEmbargoed: false,
+    isGeoRestricted: false,
+    isItunes: false,
+    airingType: "OnDemand",
+    serviceId: "tvs.vds.4105",
+    serviceName: "FunMedia",
+    playbackModes: ["Monoscopic"],
+    releaseDate: rel,
+    assets: { hlsUrl: hlsUrl(auth, embyItem) }
+  };
   return {
     playables: playables,
-    howToWatch: [{ channelId: "tvs.sbd.4000", actions: [{ type: "Play", playableId: playableId }] }],
+    howToWatch: [{
+      channelId: "tvs.sbd.4000",
+      actions: ["Play"],
+      playbackModes: ["Monoscopic"],
+      versionPicker: false,
+      versions: [{ playableId: playableId, playbackModes: ["Monoscopic"] }]
+    }],
     smartPlayables: [{ playableId: playableId }]
   };
+}
+
+function releaseMs(embyItem) {
+  if (embyItem.PremiereDate) {
+    var t = Date.parse(embyItem.PremiereDate);
+    if (!isNaN(t)) return t;
+  }
+  if (embyItem.ProductionYear) return Date.UTC(embyItem.ProductionYear, 0, 1);
+  return 0;
 }
 
 function contentObject(embyItem, token) {
@@ -380,9 +415,29 @@ function contentObject(embyItem, token) {
     type: itemType(embyItem),
     title: embyItem.Name || "",
     description: embyItem.Overview || "",
-    url: itemUrl(embyItem)
+    heroDescription: embyItem.Overview || "",
+    caption: embyItem.ProductionYear ? String(embyItem.ProductionYear) : "",
+    url: itemUrl(embyItem),
+    duration: embyItem.RunTimeTicks ? Math.round(embyItem.RunTimeTicks / 10000000) : 0,
+    releaseDate: releaseMs(embyItem),
+    isAppleOriginal: false,
+    seoNoIndex: false,
+    playbackModes: ["Monoscopic"],
+    contentAvailability: { availabilityStatus: "Available" },
+    images: {
+      contentImage: backdropImage(embyItem, token),
+      contentImage16X9: backdropImage(embyItem, token),
+      contentImageTall: posterImage(embyItem, token),
+      posterArt: posterImage(embyItem, token)
+    }
   };
-  if (embyItem.RunTimeTicks) content.duration = Math.round(embyItem.RunTimeTicks / 10000000);
+  if (embyItem.Genres && embyItem.Genres.length) {
+    content.genres = embyItem.Genres.map(function (g) {
+      var slug = String(g).toLowerCase().replace(/[^a-z0-9]+/g, "");
+      return { id: "umc.gnr.mov." + slug, name: g, type: "Genre",
+               url: "https://tv.apple.com/us/genre/" + slug + "/umc.gnr.mov." + slug };
+    });
+  }
   return content;
 }
 
@@ -417,18 +472,33 @@ function handleDetail(embyId) {
     return embyGet("/Users/" + uid + "/Items/" + encodeURIComponent(embyId) + "?Fields=" + ITEM_FIELDS)
       .then(function (item) {
         log("detail:", item.Type, item.Name); notify("detail ok", item.Type + " " + item.Name);
+        var canvasId = "uts.cvs.pp." + embyIdToUts(item.Id);
+        var ch = brandObject();
+        ch.id = "tvs.sbd.4000"; ch.name = "FunMedia"; ch.title = "FunMedia";
+        ch.url = "https://tv.apple.com/us/channel/funmedia/tvs.sbd.4000";
         var body = {
           data: {
+            badges: { hasAd: false, hasAudioDescriptions: false, hasClosedCaptions: false,
+                      hasSdh: false, hasSubtitles: true, videoQuality: "HD", videoColorRange: "SDR",
+                      audioTrackFormat: "Stereo" },
             canvas: {
-              id: "edt.cvs." + embyIdToUts(item.Id).slice("umc.cmc.".length),
-              url: itemUrl(item),
+              id: canvasId,
+              url: "https://tv.apple.com/us/room/" + canvasId,
               shelves: []
             },
             content: contentObject(item, auth.token),
-            channels: { "tvs.sbd.4000": { id: "tvs.sbd.4000", title: "FunMedia" } }
+            contentPersonalizedInfo: { inUpNext: false, isAddToUpNextEnabled: false,
+                                       isMarkAsWatchedEnabled: false, isWatched: false },
+            channels: { "tvs.sbd.4000": ch }
           }
         };
-        function addMarkers() { /* v0.2.1 experiment: fixture shelves [] */ }
+        function addMarkers() {
+          var sh = body.data.canvas.shelves;
+          if (body.data.howToWatch && body.data.howToWatch.length)
+            sh.push({ id: "uts.marker.HowToWatch", markerType: "HowToWatch" });
+          sh.push({ id: "uts.marker.About", markerType: "About" });
+          sh.push({ id: "uts.marker.Info", markerType: "Info" });
+        }
         if (item.Type === "Series") {
           return embyGet("/Shows/" + encodeURIComponent(item.Id) + "/Episodes?UserId=" + uid +
             "&Limit=100&Fields=" + ITEM_FIELDS)
