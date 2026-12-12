@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.1.3";
+var VERSION = "0.1.4";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -39,7 +39,8 @@ function parseArgument() {
   var out = {
     EmbyServer: "https://emby.auto.funmedia.stream",
     EmbyUsername: "",
-    EmbyPassword: ""
+    EmbyPassword: "",
+    EmbyPolicy: "Emby-HK"
   };
   try {
     var raw = typeof $argument === "string" ? $argument : "";
@@ -65,6 +66,7 @@ var ARGS = parseArgument();
 
 function httpRequest(options) {
   return new Promise(function (resolve, reject) {
+    if (ARGS.EmbyPolicy && !options.policy) options.policy = ARGS.EmbyPolicy;
     var method = (options.method || "GET").toLowerCase();
     var fn = $httpClient[method];
     if (!fn) { reject(new Error("no $httpClient." + method)); return; }
