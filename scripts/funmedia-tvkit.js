@@ -22,7 +22,7 @@
  */
 
 var TAG = "[FunMediaTVKit]";
-var VERSION = "0.3.8";
+var VERSION = "0.3.9";
 var CHANNEL_ID = "tvs.sbd.funmedia";
 var ITEM_PREFIX = "umc.cmc.funmedia";
 var STORE_KEY = "funmedia-tvkit-auth-v1";
@@ -494,18 +494,43 @@ function handleDetail(embyId) {
           return embyGet("/Shows/" + encodeURIComponent(item.Id) + "/Episodes?UserId=" + uid +
             "&Limit=100&Fields=" + ITEM_FIELDS)
             .then(function (json) {
-              var episodes = (json.Items || []).map(function (ep) {
-                var lock = lockupItem(ep, auth.token);
-                lock.title = "第" + (ep.IndexNumber || "?") + "集 " + (ep.Name || "");
-                lock.caption = "第" + (ep.IndexNumber || "?") + "集";
-                lock.subtitle = "S" + (ep.ParentIndexNumber || 1) + " E" + (ep.IndexNumber || "?");
-                lock.episodeNumber = ep.IndexNumber || 0;
-                lock.seasonNumber = ep.ParentIndexNumber || 1;
-                return lock;
-              });
-              if (episodes.length) {
-                body.data.canvas.shelves.push(
-                  shelf("edt.col.funmedia-episodes-" + item.Id, "剧集", episodes));
+              var items = json.Items || [];
+              if (items.length) {
+                var seasons = {};
+                items.forEach(function (ep) {
+                  var sn = ep.ParentIndexNumber || 1;
+                  var sid = embyIdToUts(item.Id) + "s" + sn;
+                  if (!seasons[sid]) seasons[sid] = {
+                    id: sid, seasonNumber: sn, title: "Season " + sn,
+                    type: "Season", showId: embyIdToUts(item.Id),
+                    images: { contentImage: backdropImage(item, auth.token),
+                              contentImageTall: posterImage(item, auth.token) }
+                  };
+                });
+                body.data.seasons = seasons;
+                var first = items[0];
+                body.data.smartEpisode = {
+                  id: embyIdToUts(first.Id), type: "Episode",
+                  title: first.Name || "", description: first.Overview || "",
+                  episodeNumber: first.IndexNumber || 1,
+                  fractionalEpisodeNumber: first.IndexNumber || 1,
+                  isFirstEpisode: true,
+                  seasonNumber: first.ParentIndexNumber || 1,
+                  seasonId: embyIdToUts(item.Id) + "s" + (first.ParentIndexNumber || 1),
+                  showId: embyIdToUts(item.Id), showTitle: item.Name || "",
+                  url: itemUrl(first), duration: first.RunTimeTicks ? Math.round(first.RunTimeTicks / 10000000) : 0,
+                  releaseDate: releaseMs(first), isAppleOriginal: false, seoNoIndex: false,
+                  playbackModes: ["Monoscopic"],
+                  images: { contentImage: backdropImage(first, auth.token),
+                            posterArt: backdropImage(first, auth.token),
+                            showPosterArt: posterImage(item, auth.token) }
+                };
+                var play = playableFor(auth, first);
+                body.data.playables = play.playables;
+                body.data.smartEpisodePlayables = play.smartPlayables;
+                play.howToWatch[0].seasons = Object.keys(seasons).map(function (sid) { return { id: sid }; });
+                body.data.howToWatch = play.howToWatch;
+                body.data.canvas.shelves.push({ id: "uts.marker.EpisodeList", markerType: "EpisodeList" });
               }
               addMarkers();
               return body;
