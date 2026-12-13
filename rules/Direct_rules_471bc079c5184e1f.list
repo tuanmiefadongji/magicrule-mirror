@@ -1,9 +1,9 @@
 # NAME: Direct
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:19:39
+# UPDATED: 2026-12-12 20:38:05
 # DOMAIN: 30
-# DOMAIN-SUFFIX: 218
+# DOMAIN-SUFFIX: 215
 # DOMAIN-KEYWORD: 10
 # USER-AGENT: 1
 # URL-REGEX: 4
@@ -96,7 +96,6 @@ DOMAIN-SUFFIX,cinematik.net
 DOMAIN-SUFFIX,cinemaz.to
 DOMAIN-SUFFIX,classix-unlimited.co.uk
 DOMAIN-SUFFIX,collaborate.download.prss.microsoft.com
-DOMAIN-SUFFIX,collaborateppe.download.prss.microsoft.com
 DOMAIN-SUFFIX,collegeboard.org
 DOMAIN-SUFFIX,comicat.org
 DOMAIN-SUFFIX,concertos.live
@@ -180,7 +179,6 @@ DOMAIN-SUFFIX,moecat.best
 DOMAIN-SUFFIX,mpnbenefits.download.prss.microsoft.com
 DOMAIN-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com
 DOMAIN-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com
-DOMAIN-SUFFIX,msdn.download.prss.microsoft.com
 DOMAIN-SUFFIX,msdprod-ad.download.prss.microsoft.com
 DOMAIN-SUFFIX,msg.vg
 DOMAIN-SUFFIX,msproduct.download.prss.microsoft.com
@@ -233,7 +231,6 @@ DOMAIN-SUFFIX,springsunday.net
 DOMAIN-SUFFIX,staticfile.org
 DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com
 DOMAIN-SUFFIX,storeedge.microsoft.com
-DOMAIN-SUFFIX,surface.download.prss.microsoft.com
 DOMAIN-SUFFIX,surface.downloads.prss.microsoft.com
 DOMAIN-SUFFIX,synology.me
 DOMAIN-SUFFIX,tjupt.org

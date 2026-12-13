@@ -1,9 +1,9 @@
 # NAME: GlobalAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-10 15:56:15
-# DOMAIN: 76
-# DOMAIN-SUFFIX: 355
+# UPDATED: 2026-12-12 18:36:50
+# DOMAIN: 82
+# DOMAIN-SUFFIX: 356
 # DOMAIN-KEYWORD: 11
 # URL-REGEX: 1
 # IP-CIDR: 1
@@ -15,12 +15,17 @@
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.youdao.com
 DOMAIN,aicloud-fe.ydstatic.com
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,api.cloudflare.com
 DOMAIN,api.github.com
 DOMAIN,api.hunyuan.cloud.tencent.com
@@ -86,6 +91,7 @@ DOMAIN,static.cloudflareinsights.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tokenplan.youdao.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,yiyan.baidu.com
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
@@ -368,6 +374,7 @@ DOMAIN-SUFFIX,qoder.cn
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qoder.com.cn
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,recraft.ai
 DOMAIN-SUFFIX,repl.co

@@ -1,9 +1,9 @@
 # NAME: ChinaIPs
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-12 08:04:01
-# IP-CIDR: 11939
-# IP-CIDR6: 4081
+# UPDATED: 2026-12-13 08:40:58
+# IP-CIDR: 11938
+# IP-CIDR6: 4080
 # IP-ASN: 5076
 
 IP-CIDR,1.0.1.0/24,no-resolve
@@ -3996,6 +3996,7 @@ IP-CIDR,112.73.0.0/19,no-resolve
 IP-CIDR,112.73.118.0/24,no-resolve
 IP-CIDR,112.73.128.0/17,no-resolve
 IP-CIDR,112.73.64.0/18,no-resolve
+IP-CIDR,112.73.96.0/19,no-resolve
 IP-CIDR,112.74.0.0/15,no-resolve
 IP-CIDR,112.74.0.0/16,no-resolve
 IP-CIDR,112.8.0.0/13,no-resolve
@@ -7919,7 +7920,6 @@ IP-CIDR,203.107.56.0/21,no-resolve
 IP-CIDR,203.107.6.0/24,no-resolve
 IP-CIDR,203.107.64.0/18,no-resolve
 IP-CIDR,203.107.70.0/23,no-resolve
-IP-CIDR,203.107.70.0/24,no-resolve
 IP-CIDR,203.107.72.0/21,no-resolve
 IP-CIDR,203.107.80.0/21,no-resolve
 IP-CIDR,203.107.96.0/23,no-resolve
@@ -10779,7 +10779,6 @@ IP-CIDR,43.240.204.0/22,no-resolve
 IP-CIDR,43.240.220.0/22,no-resolve
 IP-CIDR,43.240.240.0/20,no-resolve
 IP-CIDR,43.240.56.0/21,no-resolve
-IP-CIDR,43.240.60.0/22,no-resolve
 IP-CIDR,43.240.68.0/22,no-resolve
 IP-CIDR,43.240.72.0/21,no-resolve
 IP-CIDR,43.240.72.0/22,no-resolve
@@ -14510,7 +14509,6 @@ IP-CIDR6,240a:a00e:100::/40,no-resolve
 IP-CIDR6,240a:a00e::/48,no-resolve
 IP-CIDR6,240a:a00f::/32,no-resolve
 IP-CIDR6,240a:a010::/28,no-resolve
-IP-CIDR6,240a:a020::/29,no-resolve
 IP-CIDR6,240a:a020::/30,no-resolve
 IP-CIDR6,240a:a024::/31,no-resolve
 IP-CIDR6,240a:a026::/32,no-resolve
