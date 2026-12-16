@@ -1,9 +1,9 @@
 # NAME: GlobalAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-12 18:36:50
-# DOMAIN: 82
-# DOMAIN-SUFFIX: 356
+# UPDATED: 2026-12-15 15:48:27
+# DOMAIN: 95
+# DOMAIN-SUFFIX: 357
 # DOMAIN-KEYWORD: 11
 # URL-REGEX: 1
 # IP-CIDR: 1
@@ -12,6 +12,7 @@
 # PROCESS-NAME: 14
 # DESC: 包含URL-REGEX规则，建议搭配MITM模块使用
 
+DOMAIN,agent.xfyun.cn
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.youdao.com
 DOMAIN,aicloud-fe.ydstatic.com
@@ -47,6 +48,7 @@ DOMAIN,client-telemetry.us-east-1.amazonaws.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,codewhisperer.us-east-1.amazonaws.com
 DOMAIN,cognito-identity.us-east-1.amazonaws.com
+DOMAIN,console.xfyun.cn
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
@@ -67,6 +69,11 @@ DOMAIN,idetoolkits.amazonwebservices.com
 DOMAIN,in.appcenter.ms
 DOMAIN,llama.developer.meta.com
 DOMAIN,location.microsoft.com
+DOMAIN,maas-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas-coding-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas-token-api-lac.xf-yun.com
+DOMAIN,maas-token-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas.xfyun.cn
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,odc.officeapps.live.com
@@ -87,12 +94,18 @@ DOMAIN,qianfan.baidubce.com
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,spark-api-open.xf-yun.com
+DOMAIN,spark-api.xf-yun.com
+DOMAIN,spark-openapi-n.cn-huabei-1.xf-yun.com
+DOMAIN,sso.xfyun.cn
 DOMAIN,static.cloudflareinsights.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tokenplan.youdao.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+DOMAIN,xingchen-api.xf-yun.com
+DOMAIN,xinghuo.xfyun.cn
 DOMAIN,yiyan.baidu.com
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
 DOMAIN-SUFFIX,agentclientprotocol.com
@@ -430,6 +443,7 @@ DOMAIN-SUFFIX,tron-sg.bytelemon.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai

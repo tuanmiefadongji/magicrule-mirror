@@ -1,8 +1,8 @@
 # NAME: ChinaIPs
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-15 01:47:10
-# IP-CIDR: 11942
+# UPDATED: 2026-12-15 08:35:27
+# IP-CIDR: 11939
 # IP-CIDR6: 4080
 # IP-ASN: 5076
 
@@ -3997,7 +3997,6 @@ IP-CIDR,112.73.0.0/19,no-resolve
 IP-CIDR,112.73.118.0/24,no-resolve
 IP-CIDR,112.73.128.0/17,no-resolve
 IP-CIDR,112.73.64.0/18,no-resolve
-IP-CIDR,112.73.96.0/19,no-resolve
 IP-CIDR,112.74.0.0/15,no-resolve
 IP-CIDR,112.74.0.0/16,no-resolve
 IP-CIDR,112.8.0.0/13,no-resolve
@@ -7650,7 +7649,6 @@ IP-CIDR,202.57.192.0/23,no-resolve
 IP-CIDR,202.57.196.0/22,no-resolve
 IP-CIDR,202.57.200.0/22,no-resolve
 IP-CIDR,202.57.200.0/23,no-resolve
-IP-CIDR,202.57.202.0/23,no-resolve
 IP-CIDR,202.57.202.0/24,no-resolve
 IP-CIDR,202.57.204.0/23,no-resolve
 IP-CIDR,202.57.206.0/23,no-resolve
@@ -9319,7 +9317,6 @@ IP-CIDR,211.155.128.0/17,no-resolve
 IP-CIDR,211.155.128.0/19,no-resolve
 IP-CIDR,211.155.16.0/20,no-resolve
 IP-CIDR,211.155.160.0/20,no-resolve
-IP-CIDR,211.155.168.0/21,no-resolve
 IP-CIDR,211.155.176.0/22,no-resolve
 IP-CIDR,211.155.184.0/21,no-resolve
 IP-CIDR,211.155.224.0/21,no-resolve
