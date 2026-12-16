@@ -1,12 +1,12 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-12 09:19:56
+# UPDATED: 2026-12-16 00:41:21
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6477
+# DOMAIN-SUFFIX: 6476
 # DOMAIN-KEYWORD: 10
 # USER-AGENT: 30
-# IP-CIDR: 3826
+# IP-CIDR: 3827
 # IP-CIDR6: 4
 
 DOMAIN,api.blipsandchitz.me
@@ -393,7 +393,6 @@ DOMAIN-SUFFIX,88cdn.com
 DOMAIN-SUFFIX,88cha.com
 DOMAIN-SUFFIX,8btc.com
 DOMAIN-SUFFIX,8m2.net
-DOMAIN-SUFFIX,900.la
 DOMAIN-SUFFIX,900cha.com
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,917.com
@@ -7257,7 +7256,7 @@ IP-CIDR,103.96.148.0/22,no-resolve
 IP-CIDR,103.96.214.0/23,no-resolve
 IP-CIDR,103.96.224.0/23,no-resolve
 IP-CIDR,103.96.8.0/22,no-resolve
-IP-CIDR,103.97.112.0/23,no-resolve
+IP-CIDR,103.97.112.0/22,no-resolve
 IP-CIDR,103.97.60.0/24,no-resolve
 IP-CIDR,103.98.125.0/24,no-resolve
 IP-CIDR,103.98.127.0/24,no-resolve
@@ -8578,6 +8577,7 @@ IP-CIDR,161.163.28.0/23,no-resolve
 IP-CIDR,161.189.0.0/16,no-resolve
 IP-CIDR,161.207.0.0/16,no-resolve
 IP-CIDR,162.105.0.0/16,no-resolve
+IP-CIDR,162.4.168.0/24,no-resolve
 IP-CIDR,163.0.0.0/16,no-resolve
 IP-CIDR,163.125.0.0/16,no-resolve
 IP-CIDR,163.142.0.0/16,no-resolve
