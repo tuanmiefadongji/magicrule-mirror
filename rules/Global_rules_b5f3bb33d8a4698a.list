@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-15 08:42:33
+# UPDATED: 2026-12-16 12:20:07
 # DOMAIN: 1891
-# DOMAIN-SUFFIX: 20228
+# DOMAIN-SUFFIX: 20230
 # DOMAIN-KEYWORD: 41
 # USER-AGENT: 2
 # PROCESS-NAME: 8
@@ -19182,6 +19182,7 @@ DOMAIN-SUFFIX,timesnownews.com
 DOMAIN-SUFFIX,timestalks.com
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timewebcloud.kz
 DOMAIN-SUFFIX,timi1.me
@@ -19571,6 +19572,7 @@ DOMAIN-SUFFIX,twapperkeeper.com
 DOMAIN-SUFFIX,twaud.io
 DOMAIN-SUFFIX,twavking.com
 DOMAIN-SUFFIX,twblogger.com
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twcomix.com
 DOMAIN-SUFFIX,tweakadmin.com
 DOMAIN-SUFFIX,tweakfilms.com

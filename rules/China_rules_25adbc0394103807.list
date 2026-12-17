@@ -1,12 +1,12 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-16 00:41:21
+# UPDATED: 2026-12-17 07:13:01
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6476
+# DOMAIN-SUFFIX: 6479
 # DOMAIN-KEYWORD: 10
 # USER-AGENT: 30
-# IP-CIDR: 3827
+# IP-CIDR: 3818
 # IP-CIDR6: 4
 
 DOMAIN,api.blipsandchitz.me
@@ -680,6 +680,7 @@ DOMAIN-SUFFIX,appjiagu.com
 DOMAIN-SUFFIX,applogcdn.com
 DOMAIN-SUFFIX,applysquare.com
 DOMAIN-SUFFIX,applysquare.net
+DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,appracle.com
 DOMAIN-SUFFIX,appshike.com
 DOMAIN-SUFFIX,appsimg.com
@@ -3964,6 +3965,7 @@ DOMAIN-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mndqlib.net
+DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,mobike.com
 DOMAIN-SUFFIX,mobmore.com
@@ -4982,6 +4984,7 @@ DOMAIN-SUFFIX,t1tms.com
 DOMAIN-SUFFIX,t1y5.com
 DOMAIN-SUFFIX,t8tms.com
 DOMAIN-SUFFIX,t9tms.com
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tacool.com
 DOMAIN-SUFFIX,tadu.com
 DOMAIN-SUFFIX,taichuan.com
@@ -6828,7 +6831,6 @@ IP-CIDR,103.196.64.0/24,no-resolve
 IP-CIDR,103.196.88.0/21,no-resolve
 IP-CIDR,103.197.228.0/22,no-resolve
 IP-CIDR,103.198.124.0/22,no-resolve
-IP-CIDR,103.198.60.0/22,no-resolve
 IP-CIDR,103.2.108.0/22,no-resolve
 IP-CIDR,103.2.208.0/22,no-resolve
 IP-CIDR,103.20.112.0/22,no-resolve
@@ -7001,7 +7003,7 @@ IP-CIDR,103.240.36.0/22,no-resolve
 IP-CIDR,103.240.84.0/22,no-resolve
 IP-CIDR,103.241.220.0/22,no-resolve
 IP-CIDR,103.241.95.0/24,no-resolve
-IP-CIDR,103.242.128.0/24,no-resolve
+IP-CIDR,103.242.128.0/23,no-resolve
 IP-CIDR,103.242.168.0/23,no-resolve
 IP-CIDR,103.242.172.0/22,no-resolve
 IP-CIDR,103.242.212.0/22,no-resolve
@@ -8831,6 +8833,7 @@ IP-CIDR,202.170.216.0/21,no-resolve
 IP-CIDR,202.173.14.0/23,no-resolve
 IP-CIDR,202.173.224.0/19,no-resolve
 IP-CIDR,202.173.8.0/22,no-resolve
+IP-CIDR,202.179.240.0/20,no-resolve
 IP-CIDR,202.181.120.0/21,no-resolve
 IP-CIDR,202.181.28.0/24,no-resolve
 IP-CIDR,202.189.16.0/21,no-resolve
@@ -9257,7 +9260,7 @@ IP-CIDR,211.102.248.0/24,no-resolve
 IP-CIDR,211.102.80.0/20,no-resolve
 IP-CIDR,211.103.0.0/16,no-resolve
 IP-CIDR,211.136.0.0/13,no-resolve
-IP-CIDR,211.144.10.0/24,no-resolve
+IP-CIDR,211.144.0.0/19,no-resolve
 IP-CIDR,211.144.100.0/22,no-resolve
 IP-CIDR,211.144.104.0/22,no-resolve
 IP-CIDR,211.144.108.0/23,no-resolve
@@ -9265,17 +9268,9 @@ IP-CIDR,211.144.110.0/24,no-resolve
 IP-CIDR,211.144.112.0/24,no-resolve
 IP-CIDR,211.144.114.0/23,no-resolve
 IP-CIDR,211.144.118.0/23,no-resolve
-IP-CIDR,211.144.12.0/22,no-resolve
 IP-CIDR,211.144.120.0/21,no-resolve
-IP-CIDR,211.144.16.0/22,no-resolve
 IP-CIDR,211.144.192.0/18,no-resolve
-IP-CIDR,211.144.20.0/24,no-resolve
-IP-CIDR,211.144.22.0/24,no-resolve
-IP-CIDR,211.144.24.0/24,no-resolve
-IP-CIDR,211.144.27.0/24,no-resolve
-IP-CIDR,211.144.28.0/23,no-resolve
 IP-CIDR,211.144.64.0/19,no-resolve
-IP-CIDR,211.144.9.0/24,no-resolve
 IP-CIDR,211.144.96.0/23,no-resolve
 IP-CIDR,211.145.0.0/18,no-resolve
 IP-CIDR,211.145.64.0/20,no-resolve
@@ -10248,7 +10243,6 @@ IP-CIDR,59.111.24.0/22,no-resolve
 IP-CIDR,59.111.242.0/24,no-resolve
 IP-CIDR,59.111.244.0/24,no-resolve
 IP-CIDR,59.111.248.0/21,no-resolve
-IP-CIDR,59.111.32.0/24,no-resolve
 IP-CIDR,59.111.35.0/24,no-resolve
 IP-CIDR,59.111.40.0/21,no-resolve
 IP-CIDR,59.111.64.0/19,no-resolve
