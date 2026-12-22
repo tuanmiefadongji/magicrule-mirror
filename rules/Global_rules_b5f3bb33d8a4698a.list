@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-16 12:20:07
-# DOMAIN: 1891
-# DOMAIN-SUFFIX: 20230
+# UPDATED: 2026-12-19 08:02:32
+# DOMAIN: 1857
+# DOMAIN-SUFFIX: 20264
 # DOMAIN-KEYWORD: 41
 # USER-AGENT: 2
 # PROCESS-NAME: 8
@@ -208,9 +208,6 @@ DOMAIN,avatars.dicebear.com
 DOMAIN,avatars.hubspot.net
 DOMAIN,axiecdn.axieinfinity.com
 DOMAIN,az700632.vo.msecnd.net
-DOMAIN,az764295.vo.msecnd.net
-DOMAIN,azure.microsoft.com
-DOMAIN,azuremarketplace.microsoft.com
 DOMAIN,b-tiles.locationiq.com
 DOMAIN,b.manufact.com
 DOMAIN,b.peatio.com
@@ -236,9 +233,9 @@ DOMAIN,blob.jortage.com
 DOMAIN,blob.sololearn.com
 DOMAIN,brand-sdk.kmsmep.com
 DOMAIN,brandwidgets.outtra.com
+DOMAIN,browser-intake-datadoghq.com
 DOMAIN,bucket.noy.asia
 DOMAIN,bucket1.notaku.so
-DOMAIN,builds.dotnet.microsoft.com
 DOMAIN,bundle.5gtb.com
 DOMAIN,bundle.9gtb.com
 DOMAIN,bundle.dyn-rev.app
@@ -725,7 +722,6 @@ DOMAIN,content.powerapps.com
 DOMAIN,content.presspage.com
 DOMAIN,content.wepik.com
 DOMAIN,conversiongorilla.com
-DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,corp-backend.brevo.com
 DOMAIN,cors-proxy.htmldriven.com
 DOMAIN,courses.myecnu.org
@@ -735,7 +731,6 @@ DOMAIN,cpp-content.bhn.cards
 DOMAIN,craftassets.unraid.net
 DOMAIN,creativajs.altervista.org
 DOMAIN,creative.eizzih.com
-DOMAIN,crl.microsoft.com
 DOMAIN,crl.versign.net
 DOMAIN,crl3.digicert.com
 DOMAIN,crossborder-integration.global-e.com
@@ -769,7 +764,6 @@ DOMAIN,design.keyoxide.org
 DOMAIN,designsystem.brevo.com
 DOMAIN,detectportal.brave-http-only.com
 DOMAIN,dev.visualwebsiteoptimizer.com
-DOMAIN,developer.microsoft.com
 DOMAIN,devicons.railway.com
 DOMAIN,devnull.perfops.net
 DOMAIN,digitalhub.fifa.com
@@ -990,7 +984,6 @@ DOMAIN,images.loox.io
 DOMAIN,images.mathworks.com
 DOMAIN,images.mattel.net
 DOMAIN,images.microcms-assets.io
-DOMAIN,images.mobilism.org
 DOMAIN,images.moegoat.com
 DOMAIN,images.moovitapp.com
 DOMAIN,images.motion.dev
@@ -1255,7 +1248,6 @@ DOMAIN,moderate.cleantalk.org
 DOMAIN,modules.kernelsu.org
 DOMAIN,momentjs.com
 DOMAIN,mparticle.weather.com
-DOMAIN,mscrl.microsoft.com
 DOMAIN,mta.newfold.com
 DOMAIN,mui.com
 DOMAIN,mweb-cdn.karousell.com
@@ -1286,7 +1278,6 @@ DOMAIN,o.n1mp.org
 DOMAIN,oaos-resources.allstate.com
 DOMAIN,objects.hit.moe
 DOMAIN,ocsp.digicert.com
-DOMAIN,ocsp.microsoft.com
 DOMAIN,oneocsp.microsoft.com
 DOMAIN,ood.opsource.net
 DOMAIN,ooo.0o0.ooo
@@ -1305,7 +1296,6 @@ DOMAIN,p.sda1.dev
 DOMAIN,p16-hera-sg.larksuitecdn.com
 DOMAIN,p16-hera-va.larksuitecdn.com
 DOMAIN,pa1.aninoapps.com
-DOMAIN,packages.microsoft.com
 DOMAIN,patterns.hiive.cloud
 DOMAIN,pbs-prod.linustechtips.com
 DOMAIN,pbs.floatplane.com
@@ -1349,27 +1339,6 @@ DOMAIN,previews.fleek.co
 DOMAIN,pro2-ui-assets-s3-fy.myportfolio.com
 DOMAIN,prod-images.rippling.com
 DOMAIN,prod.addictinggames.com
-DOMAIN,prodforza.blob.core.windows.net
-DOMAIN,productionresultssa0.blob.core.windows.net
-DOMAIN,productionresultssa1.blob.core.windows.net
-DOMAIN,productionresultssa10.blob.core.windows.net
-DOMAIN,productionresultssa11.blob.core.windows.net
-DOMAIN,productionresultssa12.blob.core.windows.net
-DOMAIN,productionresultssa13.blob.core.windows.net
-DOMAIN,productionresultssa14.blob.core.windows.net
-DOMAIN,productionresultssa15.blob.core.windows.net
-DOMAIN,productionresultssa16.blob.core.windows.net
-DOMAIN,productionresultssa17.blob.core.windows.net
-DOMAIN,productionresultssa18.blob.core.windows.net
-DOMAIN,productionresultssa19.blob.core.windows.net
-DOMAIN,productionresultssa2.blob.core.windows.net
-DOMAIN,productionresultssa3.blob.core.windows.net
-DOMAIN,productionresultssa4.blob.core.windows.net
-DOMAIN,productionresultssa5.blob.core.windows.net
-DOMAIN,productionresultssa6.blob.core.windows.net
-DOMAIN,productionresultssa7.blob.core.windows.net
-DOMAIN,productionresultssa8.blob.core.windows.net
-DOMAIN,productionresultssa9.blob.core.windows.net
 DOMAIN,proxy.beyondwords.io
 DOMAIN,proxy.csidetm.com
 DOMAIN,public-assets.typeform.com
@@ -1838,8 +1807,6 @@ DOMAIN,video.cdnbye.com
 DOMAIN,videos.elephas.app
 DOMAIN,videos2.edclub.com
 DOMAIN,vip.dytt-img.com
-DOMAIN,vscode.blob.core.windows.net
-DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,vte-eu.readspeaker.com
 DOMAIN,vuejs.org
@@ -1892,7 +1859,6 @@ DOMAIN,ww2.justanswer.com
 DOMAIN,www-res.cablelabs.com
 DOMAIN,www.envoyproxy.io
 DOMAIN,www.fumadocs.dev
-DOMAIN,www.microsoft.com
 DOMAIN,www.pngmart.com
 DOMAIN,www.tbstat.com
 DOMAIN,www.typescriptlang.org
@@ -2610,7 +2576,11 @@ DOMAIN-SUFFIX,adobetechcommcallback.com
 DOMAIN-SUFFIX,adobetechcommdemo.com
 DOMAIN-SUFFIX,adobexdplatform.com
 DOMAIN-SUFFIX,adorevids.com
+DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,adsadvisor.io
 DOMAIN-SUFFIX,adsense.com
+DOMAIN-SUFFIX,adsensecustomsearchads.com
+DOMAIN-SUFFIX,adsenseformobileapps.com
 DOMAIN-SUFFIX,adskcloud.com
 DOMAIN-SUFFIX,adskcloud.net
 DOMAIN-SUFFIX,adskeng.net
@@ -2675,6 +2645,10 @@ DOMAIN-SUFFIX,advanscene.com
 DOMAIN-SUFFIX,adventofcode.com
 DOMAIN-SUFFIX,adventuresbydisney.com
 DOMAIN-SUFFIX,advertfan.com
+DOMAIN-SUFFIX,advertiserscommunity.com
+DOMAIN-SUFFIX,adwords-community.com
+DOMAIN-SUFFIX,adwords.com
+DOMAIN-SUFFIX,adwordsexpress.com
 DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,aebn.com
 DOMAIN-SUFFIX,aecexcellence.com
@@ -3248,6 +3222,8 @@ DOMAIN-SUFFIX,aplestore.com
 DOMAIN-SUFFIX,aplleipods.com
 DOMAIN-SUFFIX,apnews.com
 DOMAIN-SUFFIX,apole.com
+DOMAIN-SUFFIX,app-ads-services.com
+DOMAIN-SUFFIX,app-analytics-services-att.com
 DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,app-dynamics.com
 DOMAIN-SUFFIX,app-measurement-cn.com
@@ -4757,6 +4733,7 @@ DOMAIN-SUFFIX,binancezh.top
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bing.net
 DOMAIN-SUFFIX,bing123.com
+DOMAIN-SUFFIX,bingads.com
 DOMAIN-SUFFIX,bingagencyawards.com
 DOMAIN-SUFFIX,bingapis.com
 DOMAIN-SUFFIX,bingapistatistics.com
@@ -4930,6 +4907,7 @@ DOMAIN-SUFFIX,blue-plus.net
 DOMAIN-SUFFIX,bluefootcms.com
 DOMAIN-SUFFIX,bluehatil.com
 DOMAIN-SUFFIX,bluehatnights.com
+DOMAIN-SUFFIX,bluekai.com
 DOMAIN-SUFFIX,bluemix.com
 DOMAIN-SUFFIX,bluemix.net
 DOMAIN-SUFFIX,bluestacks.com
@@ -5405,6 +5383,7 @@ DOMAIN-SUFFIX,bromo.com
 DOMAIN-SUFFIX,bronto.com
 DOMAIN-SUFFIX,brotli.org
 DOMAIN-SUFFIX,brourou.com
+DOMAIN-SUFFIX,browser.events.data.msn.cn
 DOMAIN-SUFFIX,browser.run
 DOMAIN-SUFFIX,brutalbdsmtube.com
 DOMAIN-SUFFIX,brutalfetish.com
@@ -7475,6 +7454,8 @@ DOMAIN-SUFFIX,dotvpn.com
 DOMAIN-SUFFIX,doub.io
 DOMAIN-SUFFIX,doubibackup.com
 DOMAIN-SUFFIX,doubiyunbackup.com
+DOMAIN-SUFFIX,doubleclick.cn
+DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doublethinklab.org
 DOMAIN-SUFFIX,douchi.space
 DOMAIN-SUFFIX,doufurufabu.xyz
@@ -11348,6 +11329,7 @@ DOMAIN-SUFFIX,iloveimg.com
 DOMAIN-SUFFIX,iloveinterracial.com
 DOMAIN-SUFFIX,ilovelongtoes.com
 DOMAIN-SUFFIX,ilovexs.com
+DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,imac-apple.com
 DOMAIN-SUFFIX,imac-applecomputer.com
 DOMAIN-SUFFIX,imac.co
@@ -11928,6 +11910,7 @@ DOMAIN-SUFFIX,itisatrap.org
 DOMAIN-SUFFIX,itnel.com
 DOMAIN-SUFFIX,itools.info
 DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
 DOMAIN-SUFFIX,itsfuck.com
 DOMAIN-SUFFIX,itshidden.com
@@ -12705,6 +12688,7 @@ DOMAIN-SUFFIX,labo.wovs.tk
 DOMAIN-SUFFIX,laby.net
 DOMAIN-SUFFIX,lacomics.org
 DOMAIN-SUFFIX,ladies.com
+DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,ladybaba.net
 DOMAIN-SUFFIX,ladyboygold.com
 DOMAIN-SUFFIX,lagranepoca.com
@@ -13696,6 +13680,7 @@ DOMAIN-SUFFIX,microsoft.uz
 DOMAIN-SUFFIX,microsoft365.com
 DOMAIN-SUFFIX,microsoftaccountguard.com
 DOMAIN-SUFFIX,microsoftadc.com
+DOMAIN-SUFFIX,microsoftads.com
 DOMAIN-SUFFIX,microsoftadvertising.com
 DOMAIN-SUFFIX,microsoftadvertisingregionalawards.com
 DOMAIN-SUFFIX,microsoftaffiliates.com
@@ -14061,6 +14046,7 @@ DOMAIN-SUFFIX,mobileinternational.com
 DOMAIN-SUFFIX,mobilemarketo.com
 DOMAIN-SUFFIX,mobileview.page
 DOMAIN-SUFFIX,mobilevrxxx.com
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,mobilius.top
 DOMAIN-SUFFIX,mobmyanmar.com
 DOMAIN-SUFFIX,mochajs.org
@@ -14315,6 +14301,7 @@ DOMAIN-SUFFIX,ms-studiosmedia.com
 DOMAIN-SUFFIX,ms365surfaceoffer.com
 DOMAIN-SUFFIX,ms4dre.com
 DOMAIN-SUFFIX,msa-it.org
+DOMAIN-SUFFIX,msads.net
 DOMAIN-SUFFIX,msappproxy.net
 DOMAIN-SUFFIX,msauthimages.net
 DOMAIN-SUFFIX,mschallenge2018.com
@@ -14428,6 +14415,7 @@ DOMAIN-SUFFIX,my3dhentai.com
 DOMAIN-SUFFIX,my45.com
 DOMAIN-SUFFIX,my9nj.com
 DOMAIN-SUFFIX,myaccountglobalcash.com
+DOMAIN-SUFFIX,myadx.net
 DOMAIN-SUFFIX,myamateurgirls.net
 DOMAIN-SUFFIX,myamateurtv.com
 DOMAIN-SUFFIX,myanalytics.cdn.office.net
@@ -16610,6 +16598,7 @@ DOMAIN-SUFFIX,quovadisglobal.com
 DOMAIN-SUFFIX,quran.com
 DOMAIN-SUFFIX,qutebrowser.org
 DOMAIN-SUFFIX,qwant.com
+DOMAIN-SUFFIX,qwapi.com
 DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
@@ -17235,6 +17224,8 @@ DOMAIN-SUFFIX,salesforceiq.com
 DOMAIN-SUFFIX,salesforceliveagent.com
 DOMAIN-SUFFIX,salesforcemarketingcloud.com
 DOMAIN-SUFFIX,samsung.com
+DOMAIN-SUFFIX,samsungadhub.com
+DOMAIN-SUFFIX,samsungads.com
 DOMAIN-SUFFIX,samsungapps.com
 DOMAIN-SUFFIX,samsungcloud.com
 DOMAIN-SUFFIX,samsungconsent.com
@@ -17471,6 +17462,7 @@ DOMAIN-SUFFIX,services-apple.net
 DOMAIN-SUFFIX,services-exchange.com
 DOMAIN-SUFFIX,serviceshp.com
 DOMAIN-SUFFIX,servicetalk.io
+DOMAIN-SUFFIX,serving-sys.com
 DOMAIN-SUFFIX,sesawe.net
 DOMAIN-SUFFIX,seselah.com
 DOMAIN-SUFFIX,sesenovel.com
@@ -18014,6 +18006,7 @@ DOMAIN-SUFFIX,sn-esp.site
 DOMAIN-SUFFIX,snap-dev.net
 DOMAIN-SUFFIX,snap-telemetry.io
 DOMAIN-SUFFIX,snap.com
+DOMAIN-SUFFIX,snapads.com
 DOMAIN-SUFFIX,snapchat.com
 DOMAIN-SUFFIX,snapcraft.io
 DOMAIN-SUFFIX,snapdragon.cn
@@ -18040,6 +18033,7 @@ DOMAIN-SUFFIX,sobees.com
 DOMAIN-SUFFIX,socailcam.com
 DOMAIN-SUFFIX,socalbmw.com
 DOMAIN-SUFFIX,soccermatchpass.com
+DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,social
 DOMAIN-SUFFIX,social.com
 DOMAIN-SUFFIX,social.edu.ci
@@ -19500,6 +19494,7 @@ DOMAIN-SUFFIX,tubegalore.com
 DOMAIN-SUFFIX,tubeislam.com
 DOMAIN-SUFFIX,tubelombia.net
 DOMAIN-SUFFIX,tubemature.tv
+DOMAIN-SUFFIX,tubemogul.com
 DOMAIN-SUFFIX,tubemovies4k.com
 DOMAIN-SUFFIX,tubeorigin.com
 DOMAIN-SUFFIX,tubepatrol.org
@@ -20734,6 +20729,8 @@ DOMAIN-SUFFIX,websnapr.com
 DOMAIN-SUFFIX,webtoons.com
 DOMAIN-SUFFIX,webtoonscorp.com
 DOMAIN-SUFFIX,webtype.com
+DOMAIN-SUFFIX,webvisor.com
+DOMAIN-SUFFIX,webvisor.org
 DOMAIN-SUFFIX,webwarper.net
 DOMAIN-SUFFIX,wechatlawsuit.com
 DOMAIN-SUFFIX,weebly.com
@@ -21629,6 +21626,7 @@ DOMAIN-SUFFIX,y2mate.com
 DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,yaddal.tv
 DOMAIN-SUFFIX,yadori.club
+DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yaeby.info
 DOMAIN-SUFFIX,yaeby.pro
 DOMAIN-SUFFIX,yahoo.ae
@@ -21762,7 +21760,9 @@ DOMAIN-SUFFIX,yandexcloud.net
 DOMAIN-SUFFIX,yandexcom.net
 DOMAIN-SUFFIX,yandexdataschool.com
 DOMAIN-SUFFIX,yandexgo.com
+DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,yandexwebcache.net
+DOMAIN-SUFFIX,yango-ads.com
 DOMAIN-SUFFIX,yango-b2b.com
 DOMAIN-SUFFIX,yango-team.com
 DOMAIN-SUFFIX,yango-tech.com
