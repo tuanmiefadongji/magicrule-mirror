@@ -1,9 +1,9 @@
 # NAME: Google
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-24 02:57:17
+# UPDATED: 2026-12-25 00:40:48
 # DOMAIN: 247
-# DOMAIN-SUFFIX: 988
+# DOMAIN-SUFFIX: 984
 # DOMAIN-KEYWORD: 7
 # IP-CIDR: 2
 # PROCESS-NAME: 4
@@ -296,10 +296,6 @@ DOMAIN-SUFFIX,aida.googleapis.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,amp-error-reporting.appspot.com
-DOMAIN-SUFFIX,amp.dev
-DOMAIN-SUFFIX,ampproject.com
-DOMAIN-SUFFIX,ampproject.net
-DOMAIN-SUFFIX,ampproject.org
 DOMAIN-SUFFIX,analytics-alv.google.com
 DOMAIN-SUFFIX,analytics.admob.com
 DOMAIN-SUFFIX,analytics.google.com
