@@ -1,9 +1,9 @@
 # NAME: Developer
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-24 07:08:59
+# UPDATED: 2026-12-25 07:42:10
 # DOMAIN: 96
-# DOMAIN-SUFFIX: 692
+# DOMAIN-SUFFIX: 694
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -714,6 +714,7 @@ DOMAIN-SUFFIX,v8project.org
 DOMAIN-SUFFIX,vagrantcloud.com
 DOMAIN-SUFFIX,vagrantup.com
 DOMAIN-SUFFIX,vaultproject.io
+DOMAIN-SUFFIX,vercel-analytics.com
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-insights.com
 DOMAIN-SUFFIX,vercel-status.com
@@ -723,6 +724,7 @@ DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vercel.dev
 DOMAIN-SUFFIX,vercel.events
+DOMAIN-SUFFIX,vercel.link
 DOMAIN-SUFFIX,vercel.live
 DOMAIN-SUFFIX,vercel.pub
 DOMAIN-SUFFIX,vercel.sh
