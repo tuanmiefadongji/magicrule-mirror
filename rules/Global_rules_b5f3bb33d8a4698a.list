@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-25 15:12:10
-# DOMAIN: 1858
-# DOMAIN-SUFFIX: 20309
+# UPDATED: 2026-12-27 09:46:56
+# DOMAIN: 1859
+# DOMAIN-SUFFIX: 20324
 # DOMAIN-KEYWORD: 41
 # USER-AGENT: 2
 # PROCESS-NAME: 8
@@ -1206,6 +1206,7 @@ DOMAIN,media.glassdoor.com
 DOMAIN,media.graphassets.com
 DOMAIN,media.hachyderm.io
 DOMAIN,media.invisioncic.com
+DOMAIN,media.jewelfeed.com
 DOMAIN,media.karousell.com
 DOMAIN,media.kit.com
 DOMAIN,media.letsdeel.com
@@ -3146,6 +3147,7 @@ DOMAIN-SUFFIX,ankiuser.net
 DOMAIN-SUFFIX,ankiweb.net
 DOMAIN-SUFFIX,annamilk.com
 DOMAIN-SUFFIX,annas-archive.org
+DOMAIN-SUFFIX,anntw.com
 DOMAIN-SUFFIX,annualpelvicexam.com
 DOMAIN-SUFFIX,annualreviews.org
 DOMAIN-SUFFIX,anobii.com
@@ -3564,6 +3566,7 @@ DOMAIN-SUFFIX,asianthumbs.org
 DOMAIN-SUFFIX,asianxxxvideos.cc
 DOMAIN-SUFFIX,asiaone.com
 DOMAIN-SUFFIX,asiasociety.org
+DOMAIN-SUFFIX,asiatimes.com
 DOMAIN-SUFFIX,asjmapihost.cc
 DOMAIN-SUFFIX,ask.com
 DOMAIN-SUFFIX,asknudes.com
@@ -6053,6 +6056,7 @@ DOMAIN-SUFFIX,cherrysave.com
 DOMAIN-SUFFIX,chess.com
 DOMAIN-SUFFIX,chesscomfiles.com
 DOMAIN-SUFFIX,chhongbi.org
+DOMAIN-SUFFIX,chiangraitimes.com
 DOMAIN-SUFFIX,chianxv.buzz
 DOMAIN-SUFFIX,chicagolandbmw.com
 DOMAIN-SUFFIX,chicksonblackdicks.com
@@ -7977,6 +7981,7 @@ DOMAIN-SUFFIX,elephanttubenew.com
 DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,elevenlabsusercontent.com
+DOMAIN-SUFFIX,elfsightcdn.com
 DOMAIN-SUFFIX,elgaronline.com
 DOMAIN-SUFFIX,elgoog.im
 DOMAIN-SUFFIX,elifesciences.org
@@ -10083,6 +10088,7 @@ DOMAIN-SUFFIX,guccitimeless.com
 DOMAIN-SUFFIX,guifw.xyz
 DOMAIN-SUFFIX,guishan.org
 DOMAIN-SUFFIX,gumroad.com
+DOMAIN-SUFFIX,gunosy.com
 DOMAIN-SUFFIX,gunsamerica.com
 DOMAIN-SUFFIX,guo.media
 DOMAIN-SUFFIX,guochantube.com
@@ -11062,6 +11068,7 @@ DOMAIN-SUFFIX,i-book.com
 DOMAIN-SUFFIX,i-book.net
 DOMAIN-SUFFIX,i-cable.com
 DOMAIN-SUFFIX,i-cablecomm.com
+DOMAIN-SUFFIX,i-meihua.com
 DOMAIN-SUFFIX,i-o-u.info
 DOMAIN-SUFFIX,i-scmp.com
 DOMAIN-SUFFIX,i.optimole.com
@@ -11978,6 +11985,7 @@ DOMAIN-SUFFIX,iyf.tv
 DOMAIN-SUFFIX,iyouport.com
 DOMAIN-SUFFIX,iyouport.org
 DOMAIN-SUFFIX,izmirautodeskegitimleri.com
+DOMAIN-SUFFIX,j-cast.com
 DOMAIN-SUFFIX,j.mp
 DOMAIN-SUFFIX,j2objc.org
 DOMAIN-SUFFIX,jabcomix.com
@@ -14830,6 +14838,7 @@ DOMAIN-SUFFIX,newpipe.net
 DOMAIN-SUFFIX,newpppp.com
 DOMAIN-SUFFIX,newrelic.com
 DOMAIN-SUFFIX,newrepublic.com
+DOMAIN-SUFFIX,news.livedoor.com
 DOMAIN-SUFFIX,news18.com
 DOMAIN-SUFFIX,news24.com
 DOMAIN-SUFFIX,newsamerica.com
@@ -14846,6 +14855,7 @@ DOMAIN-SUFFIX,newsgawakaru.com
 DOMAIN-SUFFIX,newsmax.com
 DOMAIN-SUFFIX,newsmaxtv.com
 DOMAIN-SUFFIX,newsnowfox.com
+DOMAIN-SUFFIX,newspicks.com
 DOMAIN-SUFFIX,newssyndication.com
 DOMAIN-SUFFIX,newstamago.com
 DOMAIN-SUFFIX,newstapa.org
@@ -14929,6 +14939,7 @@ DOMAIN-SUFFIX,nickscipio.com
 DOMAIN-SUFFIX,nico.ms
 DOMAIN-SUFFIX,nicolepeters.com
 DOMAIN-SUFFIX,niconico.com
+DOMAIN-SUFFIX,nifty.com
 DOMAIN-SUFFIX,night.livedoor.biz
 DOMAIN-SUFFIX,nights.fun
 DOMAIN-SUFFIX,nightswatch.top
@@ -17983,6 +17994,7 @@ DOMAIN-SUFFIX,sling.com
 DOMAIN-SUFFIX,slinginternational.com
 DOMAIN-SUFFIX,slobodnaevropa.mk
 DOMAIN-SUFFIX,slotbitches.com
+DOMAIN-SUFFIX,slownews.com
 DOMAIN-SUFFIX,slutload.com
 DOMAIN-SUFFIX,slutmoonbeam.com
 DOMAIN-SUFFIX,sluts.xyz
@@ -18007,6 +18019,7 @@ DOMAIN-SUFFIX,smartexpos.com
 DOMAIN-SUFFIX,smartfea.com
 DOMAIN-SUFFIX,smartmailcloud.com
 DOMAIN-SUFFIX,smartnastran.com
+DOMAIN-SUFFIX,smartnews.com
 DOMAIN-SUFFIX,smartone.com
 DOMAIN-SUFFIX,smartoneholdings.com
 DOMAIN-SUFFIX,smartonerobotics.com
@@ -18941,9 +18954,12 @@ DOMAIN-SUFFIX,thai-xxx.com
 DOMAIN-SUFFIX,thai69.com
 DOMAIN-SUFFIX,thaichix.com
 DOMAIN-SUFFIX,thaicuties.com
+DOMAIN-SUFFIX,thaiexaminer.com
 DOMAIN-SUFFIX,thaigirls.net
 DOMAIN-SUFFIX,thaigirls100.net
 DOMAIN-SUFFIX,thaiheadlines.com
+DOMAIN-SUFFIX,thaipbsworld.com
+DOMAIN-SUFFIX,thaipublica.org
 DOMAIN-SUFFIX,thanksloyalty.com
 DOMAIN-SUFFIX,thawte.com
 DOMAIN-SUFFIX,thdh.cc
