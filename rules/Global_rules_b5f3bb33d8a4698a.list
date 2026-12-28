@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-27 09:46:56
-# DOMAIN: 1859
-# DOMAIN-SUFFIX: 20324
+# UPDATED: 2026-12-27 23:04:49
+# DOMAIN: 1862
+# DOMAIN-SUFFIX: 20325
 # DOMAIN-KEYWORD: 41
 # USER-AGENT: 2
 # PROCESS-NAME: 8
@@ -448,6 +448,7 @@ DOMAIN,cdn.javmiku.com
 DOMAIN,cdn.jetboost.io
 DOMAIN,cdn.jetphotos.com
 DOMAIN,cdn.jitbit.com
+DOMAIN,cdn.jjdsn.site
 DOMAIN,cdn.joincommunity.xyz
 DOMAIN,cdn.joinhoney.com
 DOMAIN,cdn.jolipage.co
@@ -1047,6 +1048,7 @@ DOMAIN,img.etimg.com
 DOMAIN,img.fastcybers.com
 DOMAIN,img.foresightnews.pro
 DOMAIN,img.fzf404.art
+DOMAIN,img.gurenla.com
 DOMAIN,img.hellofresh.com
 DOMAIN,img.helpnetsecurity.com
 DOMAIN,img.ifunny.co
@@ -1864,6 +1866,7 @@ DOMAIN,www.fumadocs.dev
 DOMAIN,www.pngmart.com
 DOMAIN,www.tbstat.com
 DOMAIN,www.typescriptlang.org
+DOMAIN,wwwfile.realtek.com
 DOMAIN,y.yarn.co
 DOMAIN,yangzhi.app
 DOMAIN,zod.dev
@@ -4615,6 +4618,7 @@ DOMAIN-SUFFIX,bfnn.org
 DOMAIN-SUFFIX,bftuvip.com
 DOMAIN-SUFFIX,bfzypic.com
 DOMAIN-SUFFIX,bg
+DOMAIN-SUFFIX,bgbstatic.com
 DOMAIN-SUFFIX,bgicdn.com
 DOMAIN-SUFFIX,bgm.tv
 DOMAIN-SUFFIX,bgme.me

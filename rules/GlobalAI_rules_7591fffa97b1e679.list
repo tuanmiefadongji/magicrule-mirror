@@ -1,8 +1,8 @@
 # NAME: GlobalAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-26 17:23:52
-# DOMAIN: 295
+# UPDATED: 2026-12-27 14:26:44
+# DOMAIN: 297
 # DOMAIN-SUFFIX: 551
 # DOMAIN-KEYWORD: 11
 # URL-REGEX: 1
@@ -25,6 +25,7 @@ DOMAIN,aida.googleapis.com
 DOMAIN,aigc.s3.amazonaws.com
 DOMAIN,aip.baidubce.com
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
@@ -132,6 +133,7 @@ DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,geller-pa.googleapis.com
 DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,idetoolkits-hostedfiles.amazonaws.com
